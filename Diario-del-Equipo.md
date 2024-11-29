@@ -81,9 +81,10 @@
 
 
 - **Acuerdo 2024-02-03**: Se definió el formato estándar para los issues:
-  -
-  -
+  - Formato: `WI- <NOMBRE DEL WI> - FEATURE/TEST`
+
 - **Acuerdo 2024-02-04**: La integración continua (CI) se realizará con revisiones automáticas en cada pull request hacia `develop`.  
-- **Acuerdo 2024-02-05**: Las ramas se cerrarán únicamente tras:
-  - Fusión exitosa en `develop` o `main`.  
-  - Eliminación de la rama en remoto una vez confirmada la integración.
+  - Cada 3 días, se mergeará la rama de `develop`en `main`, salvo errores en los que haya que interactuar mediante las ramas `hotfix`.
+
+- **Acuerdo 2024-02-05**: No se realizarán un cierre como tal de ramas:
+  - Se contará su cierre una vez haya pasado un período en el que no haya más commits, para poder mantener un registro completo de todos los cambios del proyecto
