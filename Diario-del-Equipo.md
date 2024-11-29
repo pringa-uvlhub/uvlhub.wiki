@@ -1,0 +1,87 @@
+# Proyecto: pringa-hub
+
+- **Grupo**: 1
+- **Curso escolar**: 2024/2025
+- **Asignatura**: Evolución y Gestión de la Configuración
+
+## Miembros del grupo (en orden alfabético según apellido)
+
+- Diañez Suárez, Daniel
+- Díaz Ordóñez, Pablo
+- Escalante Ramos, María
+- Fernández Rodríguez, Jesús
+- García Rodríguez, Javier
+- González Ortiz, Miguel
+- Mateos Villarejo, Francisco
+- Nieto Vicioso, Javier
+- Palacios Pineda, Manuel
+- Palomo García, Miguel
+- Periáñez Franco, Luis Javier
+
+---
+
+## Resumen de total de reuniones empleadas en el equipo
+
+- **Total de reuniones**: 2
+- **Total de reuniones presenciales**: 0 
+- **Total de reuniones virtuales**: 2
+- **Total de tiempo empleado en reuniones presenciales**: 0
+- **Total de tiempo empleado en reuniones virtuales**: 3 horas y 15 minutos
+
+---
+
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+
+## **ACTA 2024-01**
+
+### **Detalles de la Reunión**
+- **Asistentes**: Grupo pringa-hub-1 
+- **Fecha**: 19/10/2024  
+- **Hora de Inicio**: 11:15  
+- **Hora de Finalización**: 13:00  
+
+### **Temas Tratados**
+1. Revisión de los WIs (Work Items) propuestos para el desarrollo.  
+2. Redacción del acta fundacional con vistas a su entrega en la fase M1 del proyecto.  
+
+### **Acuerdos Tomados**
+- **Acuerdo 2024-01-01**: Se definieron los Work Items prioritarios para el desarrollo de ambos equipos:  
+  - Priorización de tareas según urgencia y recursos disponibles.  
+  - Definición de responsables por cada WI asignado.  
+- **Acuerdo 2024-01-02**: Se completó el acta fundacional que será entregada como parte del Milestone 1 (M1), quedando aprobada por todos los asistentes.  
+
+
+
+## **ACTA 2024-02**
+
+### **Detalles de la Reunión**
+- **Asistentes**: Grupo pringa-hub-1 y pringa-hub-2
+- **Fecha**: 28/10/2024  
+- **Hora de Inicio**: 16:00  
+- **Hora de Finalización**: 17:30  
+
+### **Temas Tratados**
+1. Formato para los mensajes de commits.  
+2. Configuración de ramas de desarrollo y flujo de trabajo.  
+3. Estándar para el formato y gestión de issues.  
+4. Proceso de integración continua.  
+5. Criterios y procedimientos para cerrar ramas de trabajo.  
+
+### **Acuerdos Tomados**
+- **Acuerdo 2024-02-01**: Se estableció un formato unificado para los mensajes de commits. En concreto, se definieron varios aspectos:
+  - No se va a aplicar un límite al cuerpo de los commits
+  - El tipo de commit podrá ser de varios tipos: `feat`,`fix`,`config`,`docs`, y `testing`. 
+
+
+- **Acuerdo 2024-02-02**: Se configurará el siguiente flujo de trabajo para las ramas:
+  - No se procederá a crear ramas de release.
+  - 
+  -
+  -
+  - 
+
+- **Acuerdo 2024-02-03**: Se definió el formato estándar para los issues:
+- **Acuerdo 2024-02-04**: La integración continua (CI) se realizará con revisiones automáticas en cada pull request hacia `develop`.  
+- **Acuerdo 2024-02-05**: Las ramas se cerrarán únicamente tras:
+  - Fusión exitosa en `develop` o `main`.  
+  - Eliminación de la rama en remoto una vez confirmada la integración.
