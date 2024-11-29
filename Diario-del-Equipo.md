@@ -75,12 +75,14 @@
 
 - **Acuerdo 2024-02-02**: Se configurará el siguiente flujo de trabajo para las ramas:
   - No se procederá a crear ramas de release.
-  - 
-  -
-  -
-  - 
+  - Se generarán ramas del tipo `config`, destinadas a la configuración del proyecto, por encima de las funcionalidades a desarrollar
+  - Las ramas de `hotfix` que se tengan que crear, serán para `develop`.
+  - Se generarán ramas de `test`, para desarrollar los respectivos tests de las funcionalidades
+
 
 - **Acuerdo 2024-02-03**: Se definió el formato estándar para los issues:
+  -
+  -
 - **Acuerdo 2024-02-04**: La integración continua (CI) se realizará con revisiones automáticas en cada pull request hacia `develop`.  
 - **Acuerdo 2024-02-05**: Las ramas se cerrarán únicamente tras:
   - Fusión exitosa en `develop` o `main`.  
