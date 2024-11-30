@@ -1,3 +1,2 @@
-[Acta Fundacional](Acta-Fundacional)
-
-[Diario del Equipo](Diario-del-Equipo)
+- [Acta Fundacional](Acta-Fundacional)  
+- [Diario del Equipo](Diario-del-Equipo)
