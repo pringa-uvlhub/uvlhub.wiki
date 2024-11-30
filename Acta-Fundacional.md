@@ -62,15 +62,14 @@
 - **Buenas prácticas**:
   - Mensajes descriptivos, atómicos, cohesivos y coherentes.
   - Título limitado a 50 caracteres (excluyendo el 'tipo').
-  - Uso de modo imperativo en el título.
-  - Líneas del cuerpo limitadas a 72 caracteres.
-
 - **Estructura de un commit**:
 
 
 - `type` puede ser:
   - `Feat`: Nuevas funcionalidades o cambios menores.
+  - `Test`: Pruebas en la aplicación.
   - `Fix`: Solución de errores.
+  - `Config`: Cambios en la configuracion del proyecto.
   - `Docs`: Adición o actualización de documentación.
 - **Cuerpo del mensaje**: Párrafo explicativo siguiendo las reglas descritas.
 
@@ -84,8 +83,8 @@
 
 - **Ramas auxiliares**:
 - `feature`: Para nuevas funcionalidades (creadas a partir de `develop`).
-- `release`: Para preparar nuevas versiones (creadas a partir de `develop`).
-- `hotfix`: Para bugs críticos en producción (creadas a partir de `main` o `master`).
+- `fix`: Para corregir bugs (creadas a partir de `develop`).
+- `configuration`: Para implementar cambios en la configuración del repositorio (creadas a partir de `develop`).
 
 ---
 
