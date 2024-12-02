@@ -24,9 +24,9 @@
 
 - **Total de reuniones**: 2
 - **Total de reuniones presenciales**: 0 
-- **Total de reuniones virtuales**: 2
+- **Total de reuniones virtuales**: 3
 - **Total de tiempo empleado en reuniones presenciales**: 0
-- **Total de tiempo empleado en reuniones virtuales**: 3 horas y 15 minutos
+- **Total de tiempo empleado en reuniones virtuales**: 3 horas y 30 minutos
 
 ---
 
@@ -88,3 +88,18 @@
 
 - **Acuerdo 2024-02-05**: No se realizarán un cierre como tal de ramas:
   - Se contará su cierre una vez haya pasado un período en el que no haya más commits, para poder mantener un registro completo de todos los cambios del proyecto
+
+## **ACTA 2024-03**
+
+### **Detalles de la Reunión**
+- **Asistentes**: Grupo pringa-hub-1 y pringa-hub-2
+- **Fecha**: 02/12/2024  
+- **Hora de Inicio**: 12:30  
+- **Hora de Finalización**: 12:45  
+
+### **Temas Tratados**
+1. Desarrollo de ramas dedicadas a testing de cada WI
+
+### **Acuerdos Tomados**
+- **Acuerdo 2024-03-01**: Se estableció que se desarrollará una rama para desarrollar los tests necesarios para cada WI.
+  - El formato de esta rama será `test/<Nombre-de-WI>`
