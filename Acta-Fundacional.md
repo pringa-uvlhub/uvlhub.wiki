@@ -85,6 +85,7 @@
 - `feature`: Para nuevas funcionalidades (creadas a partir de `develop`).
 - `fix`: Para corregir bugs (creadas a partir de `develop`).
 - `configuration`: Para implementar cambios en la configuración del repositorio (creadas a partir de `develop`).
+- `test`: Para implementar las pruebas asociadas a cada WI (creadas a partir de `develop`).
 
 ---
 
