@@ -60,6 +60,7 @@
 ## 2. Política de mensajes de commit
 
 - **Buenas prácticas**:
+  - Contenido en **`inglés`**
   - Mensajes descriptivos, atómicos, cohesivos y coherentes.
   - Título limitado a 50 caracteres (excluyendo el 'tipo').
 - **Estructura de un commit**:
