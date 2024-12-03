@@ -99,8 +99,9 @@
 
 ### **Temas Tratados**
 1. Desarrollo de ramas dedicadas a testing de cada WI
-2. La nomenclatura de las PR de release será: Release/DD-MM-YYYY , cosa que facilita llevar un control porque se ha decidido hacer merge a main cada 3 dias.
+2. Nomenclatura asociada a las PR de release. 
 
 ### **Acuerdos Tomados**
 - **Acuerdo 2024-03-01**: Se estableció que se desarrollará una rama para desarrollar los tests necesarios para cada WI.
   - El formato de esta rama será `test/<Nombre-de-WI>`
+- **Acuerdo 2024-03-02**: La nomenclatura de las PR de release será: `Release/DD-MM-YYYY` , cosa que facilita llevar un control porque se ha decidido hacer merge a main cada 3 dias.
