@@ -72,6 +72,7 @@
   - `Fix`: Solución de errores.
   - `Config`: Cambios en la configuracion del proyecto.
   - `Docs`: Adición o actualización de documentación.
+  - `Migrations`: Para los commits automáticos en develop relacionados con las migraciones.
 - **Cuerpo del mensaje**: Párrafo explicativo siguiendo las reglas descritas.
 
 ---
