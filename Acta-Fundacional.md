@@ -102,6 +102,7 @@ equipo que la vaya a desarrollar.
 - `Feature`: Nuevas funcionalidades.
 - `Test`: Problemas relacionados con pruebas.
 - `Fix`: Problemas que afectan el funcionamiento normal.
+- `Config`: Para configuraciones del repositorio
 
 La gestión se llevará a cabo mediante el tablón de teras de GitHub, donde cada issue
 pasará por 4 estados:
