@@ -42,20 +42,21 @@
 ### Indicadores del proyecto
 
 Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces.
+
 | Miembro del equipo                | Horas (HH) | Commits (XX) | LoC (YY) | Test (ZZ) | Issues (II) | Work Item                     |
 |-----------------------------------|------------|--------------|----------|-----------|-------------|-------------------------------|
-| Diañez Suárez, Daniel             | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| Díaz Ordóñez, Pablo               | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| Escalante Ramos, María            | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| Fernández Rodríguez, Jesús        | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| García Rodríguez, Javier          | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| González Ortiz, Miguel            | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| Mateos Villarejo, Francisco       | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| Nieto Vicioso, Javier             | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| Palacios Pineda, Manuel           | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| Palomo García, Miguel             | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| Periáñez Franco, Luis Javier      | HH         | XX           | YY       | ZZ        | II          | Descripción breve            |
-| **TOTAL**                         | tHH        | tXX          | tYY      | tZZ       | tII         | Descripción breve            |
+| Diañez Suárez, Daniel             | HH         | XX           | YY       | ZZ        | II          | Remember my password          |
+| Díaz Ordóñez, Pablo               | HH         | XX           | YY       | ZZ        | II          | Export to draw.io             |
+| Escalante Ramos, María            | HH         | XX           | YY       | ZZ        | II          | Advanced filtering            |
+| Fernández Rodríguez, Jesús        | HH         | XX           | YY       | ZZ        | II          | Staging area                  | 
+| García Rodríguez, Javier          | HH         | XX           | YY       | ZZ        | II          | View user profile             |
+| González Ortiz, Miguel            | HH         | XX           | YY       | ZZ        | II          | Rate datasets                 |
+| Mateos Villarejo, Francisco       | HH         | XX           | YY       | ZZ        | II          | Dashboard                     |
+| Nieto Vicioso, Javier             | HH         | XX           | YY       | ZZ        | II          | Signup validation             |
+| Palacios Pineda, Manuel           | HH         | XX           | YY       | ZZ        | II          | Improve UI                    |
+| Palomo García, Miguel             | HH         | XX           | YY       | ZZ        | II          | Build my datasets             |
+| Periáñez Franco, Luis Javier      | HH         | XX           | YY       | ZZ        | II          | Create communities            |
+| **TOTAL**                         | tHH        | tXX          | tYY      | tZZ       | tII         |                               |
 
 
 ### Detalles de los indicadores
@@ -70,7 +71,11 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 
 ### Integración con otros equipos
 
+El proyecto está desarrollado por 2 grupos, `pringa-hub-1` y `pringa-hub-2`.
+
+
 ---
+
 
 ### Resumen ejecutivo (800 palabras aproximadamente)
 
@@ -83,13 +88,13 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 
 El sistema desarrollado tiene como objetivo principal proporcionar un repositorio accesible y eficiente para la gestión, creación y exploración de modelos de características en formato UVL. Está diseñado para soportar diversas funcionalidades, desde la visualización de perfiles hasta la integración con herramientas externas para exportar datos, y se basa en una arquitectura moderna y modular que combina tecnologías web y APIs REST. 
 
----
 
 #### **Arquitectura del Sistema**
 
 El sistema está basado en una arquitectura cliente-servidor, utilizando **Flask** como el framework principal del backend. Los componentes principales del sistema y sus interacciones se pueden resumir en la siguiente imagen:
 
-![Arquitectura del Sistema](path/to/your/image1)
+![Arquitectura del Sistema](https://github.com/user-attachments/assets/b4a0b71e-6bcf-4501-896d-05d9f0c00889)
+
 
 1. **Aplicación Web**: El núcleo del sistema, donde los usuarios interactúan con los diferentes subsistemas a través de una interfaz intuitiva. Utiliza Flask para manejar las operaciones del backend y HTML/JavaScript para el frontend.
 2. **Almacenamiento Local**: Se apoya en MariaDB para gestionar los datos de la aplicación y los modelos UVL. Garantiza la persistencia y accesibilidad de los datos.
@@ -103,7 +108,7 @@ El sistema está basado en una arquitectura cliente-servidor, utilizando **Flask
 
 El sistema está compuesto por diversos módulos que gestionan diferentes aspectos de la funcionalidad. A continuación, se muestra el diagrama de módulos y sus interacciones:
 
-![Diagrama de Módulos](path/to/your/image2)
+![Diagrama de Módulos](https://github.com/user-attachments/assets/8a27bd70-dd05-42e2-9887-3717974d2a6d)
 
 ##### **Descripción Funcional de los Componentes**
 
