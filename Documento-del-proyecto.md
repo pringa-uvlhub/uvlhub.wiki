@@ -76,9 +76,74 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 
 ---
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema 
+
+
+#### **Visión General**
+
+El sistema desarrollado tiene como objetivo principal proporcionar un repositorio accesible y eficiente para la gestión, creación y exploración de modelos de características en formato UVL. Está diseñado para soportar diversas funcionalidades, desde la visualización de perfiles hasta la integración con herramientas externas para exportar datos, y se basa en una arquitectura moderna y modular que combina tecnologías web y APIs REST. 
 
 ---
+
+#### **Arquitectura del Sistema**
+
+El sistema está basado en una arquitectura cliente-servidor, utilizando **Flask** como el framework principal del backend. Los componentes principales del sistema y sus interacciones se pueden resumir en la siguiente imagen:
+
+![Arquitectura del Sistema](path/to/your/image1)
+
+1. **Aplicación Web**: El núcleo del sistema, donde los usuarios interactúan con los diferentes subsistemas a través de una interfaz intuitiva. Utiliza Flask para manejar las operaciones del backend y HTML/JavaScript para el frontend.
+2. **Almacenamiento Local**: Se apoya en MariaDB para gestionar los datos de la aplicación y los modelos UVL. Garantiza la persistencia y accesibilidad de los datos.
+3. **API REST Interna**: Actúa como puente entre la aplicación y servicios externos, integrándose con **Zenodo** para almacenamiento y ciencia abierta, y con **Flamapy** para análisis avanzados.
+4. **Integración con Flamapy**: Proporciona soporte para análisis complejos y personalizados relacionados con modelos de características.
+5. **Interfaz de Usuario Web**: Conecta el sistema con el navegador del usuario, ofreciendo una experiencia interactiva y fluida.
+
+---
+
+#### **Módulos y Componentes**
+
+El sistema está compuesto por diversos módulos que gestionan diferentes aspectos de la funcionalidad. A continuación, se muestra el diagrama de módulos y sus interacciones:
+
+![Diagrama de Módulos](path/to/your/image2)
+
+##### **Descripción Funcional de los Componentes**
+
+1. **Auth (Autenticación)**: Gestiona el inicio de sesión, registro de usuarios y recuperación de contraseñas. Es responsable de garantizar la seguridad y el acceso controlado a las funcionalidades.
+2. **Profile**: Permite a los usuarios visualizar y modificar información personal, configuraciones y preferencias.
+3. **Dataset**: Este es el módulo central, encargado de gestionar la creación, edición y exploración de datasets. Está conectado con otros componentes para soportar funcionalidades avanzadas como el filtrado y la exportación.
+4. **Public y Teams**: Habilitan la gestión de comunidades y fomentan la colaboración entre usuarios.
+5. **Flamapy**: Ofrece herramientas para realizar análisis avanzados de modelos de características, añadiendo valor a los procesos de investigación y desarrollo.
+6. **Webhook**: Facilita la integración de servicios externos y la automatización de flujos de trabajo.
+
+---
+
+#### **Cambios Desarrollados**
+
+Durante el proyecto, se implementaron múltiples mejoras y funcionalidades para enriquecer la experiencia de los usuarios y ampliar las capacidades del sistema. Los principales cambios realizados incluyen:
+
+Pringa-hub-1
+
+1. **View user profile**
+2. **Build my datasets**
+3. **Rate my datasets**
+4. **Staging area**
+5. **Create communities**
+
+Pringa-hub-2:
+
+6. **Remember my password**
+7. **Signup validation**
+8. **Improve UI**
+9. **Dashboard**
+10. **Advanced Filtering**
+11. **Export to draw.io**
+
+---
+
+#### **Relación entre los Componentes**
+
+
+---
+
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
