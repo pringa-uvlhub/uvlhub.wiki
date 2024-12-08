@@ -105,3 +105,22 @@
 - **Acuerdo 2024-03-01**: Se estableció que se desarrollará una rama para desarrollar los tests necesarios para cada WI.
   - El formato de esta rama será `test/<Nombre-de-WI>`
 - **Acuerdo 2024-03-02**: La nomenclatura de las PR de release será: `Release/DD-MM-YYYY` , cosa que facilita llevar un control porque se ha decidido hacer merge a main cada 3 dias.
+
+
+## **ACTA 2024-04**
+
+### **Detalles de la Reunión**
+- **Asistentes**: Grupo pringa-hub-1 y pringa-hub-2
+- **Fecha**: 08/12/2024  
+- **Hora de Inicio**: 18:00  
+- **Hora de Finalización**: 18:05
+
+### **Temas Tratados**
+1. Notificación de inactividad por parte de Javier Nieto Vicioso debido a un problema con su móvil.
+
+### **Acuerdos Tomados**
+- **Acuerdo 2024-04-01**: Javier Nieto Vicioso informa al equipo de que no pudo acceder a GitHub ni al repositorio del proyecto desde el martes pasado hasta hoy domingo, debido a que su móvil se rompió y tenía activado el 2FA (Autenticación en dos factores), lo cual le impidió gestionar sus actividades en el repositorio.
+  - Este incidente quedó resuelto hoy domingo, tras solucionar el problema.
+  - A partir de ahora, retomará sus tareas en el repositorio.
+
+
