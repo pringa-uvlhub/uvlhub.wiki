@@ -31,8 +31,8 @@
 ## Enlaces de interés
 
 - [Repositorio de código](https://github.com/pringa-uvlhub/uvlhub/)  
-- [Sistema desplegado](https://uvlhub-pringa.onrender.com/)  
-- [Versión de desarrollador desplegada]() 
+- [Versión de desarrollo del sistema desplegado](https://uvlhub-pringa.onrender.com/)  
+- [Sistema desplegado](https://uvlhub-pringa-main.onrender.com/) 
  
 
 ---
