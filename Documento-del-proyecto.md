@@ -46,7 +46,7 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 | Miembro del equipo                | Horas (HH) | Commits (XX) | LoC (YY) | Test (ZZ) | Issues (II) | Work Item                     |
 |-----------------------------------|------------|--------------|----------|-----------|-------------|-------------------------------|
 | Diañez Suárez, Daniel             | HH         | XX           | YY       | ZZ        | II          | Remember my password          |
-| Díaz Ordóñez, Pablo               | HH         | XX           | YY       | ZZ        | II          | Export to draw.io             |
+| Díaz Ordóñez, Pablo               | HH         | XX           | YY       | ZZ        | II          | Bot Integration             |
 | Escalante Ramos, María            | HH         | XX           | YY       | ZZ        | II          | Advanced filtering            |
 | Fernández Rodríguez, Jesús        | HH         | XX           | YY       | ZZ        | II          | Staging area                  | 
 | García Rodríguez, Javier          | HH         | XX           | YY       | ZZ        | II          | View user profile             |
