@@ -93,7 +93,7 @@ El sistema desarrollado tiene como objetivo principal proporcionar un repositori
 
 El sistema está basado en una arquitectura cliente-servidor, utilizando **Flask** como el framework principal del backend. Los componentes principales del sistema y sus interacciones se pueden resumir en la siguiente imagen:
 
-![Arquitectura del Sistema](https://github.com/user-attachments/assets/b4a0b71e-6bcf-4501-896d-05d9f0c00889)
+![Arquitectura del Sistema](https://docs.uvlhub.io/assets/images/uvlhub_architecture.svg)
 
 
 1. **Aplicación Web**: El núcleo del sistema, donde los usuarios interactúan con los diferentes subsistemas a través de una interfaz intuitiva. Utiliza Flask para manejar las operaciones del backend y HTML/JavaScript para el frontend.
