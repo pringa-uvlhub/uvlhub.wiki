@@ -123,4 +123,18 @@
   - Este incidente quedó resuelto hoy domingo, tras solucionar el problema.
   - A partir de ahora, retomará sus tareas en el repositorio.
 
+## **ACTA 2024-05**
 
+### **Detalles de la Reunión**
+- **Asistentes**: Grupo pringa-hub-1 y pringa-hub-2
+- **Fecha**: 11/12/2024  
+- **Hora de Inicio**: 13:00  
+- **Hora de Finalización**: 13:30
+
+### **Temas Tratados**
+1. Etiquetado a las issues relacionadas con los work items.
+2. Creación de una nueva plantilla de issues para los WI.
+
+### **Acuerdos Tomados**
+- **Acuerdo 2024-05-01**: Tras acudir a la clase del seguimiento de CI/CD, y consultar con la profesora del aula, Belén Ramos Gutiérrez, acordamos añadir la etiqueta a las issues de los WI. En concreto, se añadirá la de `priority:medium` a todos los WI, a excepción de `Fakenodo`, que recibirá la etiqueta de `priority:critical`.
+- **Acuerdo 2024-05-02**: Se creará una nueva plantilla para declarar issues a work items. No obstante, el objetivo de estas nuevas issues es añadir un cambio asociado a funcionalidad, relacionado directamente con lo solicitado para el M3, con la propuesta de cambio, ya que se asociaría ese cambio a una issue de este tipo.
