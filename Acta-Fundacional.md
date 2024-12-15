@@ -100,13 +100,14 @@ cada característica/arreglo a implementar se creará una issue asignada al miem
 equipo que la vaya a desarrollar.
 
 - **Tipos de issues**:
-- `Feature`: Nuevas funcionalidades.
-- `Test`: Problemas relacionados con pruebas.
-- `Fix`: Problemas que afectan el funcionamiento normal.
-- `Config`: Para configuraciones del repositorio
+- `WI - Feature`: Funcionalidad asociada al WI.
+- `WI - Test`: Testeo de las funciones del WI.
+- `FEAT`: Incorporación de nuevas funcionalidades o elementos visuales en la aplicación, y sus tests asociados.
+- `BUG`: Problemas o bugs que afectan el funcionamiento normal de aplicación.
+- `CONFIG`: Para configuraciones del repositorio.
+- `DOCS`: Para temas relacionados con la documentación del proyecto.
 
-La gestión se llevará a cabo mediante el tablón de teras de GitHub, donde cada issue
-pasará por 4 estados:
+La gestión se llevará a cabo mediante el tablón de tareas de GitHub, donde cada issue pasará por 4 estados:
 
 - **Estados de las issues**:
 1. `ToDo`: Tareas identificadas pero no iniciadas.
@@ -121,8 +122,6 @@ pasará por 4 estados:
 - Herramientas:
 - **Repositorio**: GitHub.
 - **Control de versiones**: Git (integrado en Visual Studio Code).
-- Convención:
-- Uso de notación `snake_case`.
 
 ---
 
@@ -136,21 +135,6 @@ pasará por 4 estados:
 
 ---
 
-## 7. Automatización de la entrega y despliegue
-
-- **Herramientas**:
-- Docker: Para despliegue continuo.
-- Render: Simulación de entorno de producción en desarrollo local.
-
----
-
-## 8. Automatización de la integración
-
-- **Github Actions**:
-- Configuración de workflows para ejecutar pruebas en `main`.
-- Workflows adicionales para cobertura en Codacy y despliegue con Docker.
-
----
 
 **Pringa-Hub** - Curso 2024/2025
 
