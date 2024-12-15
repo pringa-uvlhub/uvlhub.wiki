@@ -45,18 +45,18 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 
 | Miembro del equipo                | Horas (HH) | Commits (XX) | LoC (YY) | Test (ZZ) | Issues (II) | Work Item                     |
 |-----------------------------------|------------|--------------|----------|-----------|-------------|-------------------------------|
-| Diañez Suárez, Daniel             | HH         | XX           | YY       | ZZ        | II          | Remember my password          |
-| Díaz Ordóñez, Pablo               | HH         | XX           | YY       | ZZ        | II          | Bot Integration             |
-| Escalante Ramos, María            | HH         | XX           | YY       | ZZ        | II          | Advanced filtering            |
-| Fernández Rodríguez, Jesús        | HH         | XX           | YY       | ZZ        | II          | Staging area                  | 
-| García Rodríguez, Javier          | HH         | XX           | YY       | ZZ        | II          | View user profile             |
-| González Ortiz, Miguel            | HH         | XX           | YY       | ZZ        | II          | Rate datasets                 |
-| Mateos Villarejo, Francisco       | HH         | XX           | YY       | ZZ        | II          | Dashboard                     |
-| Nieto Vicioso, Javier             | HH         | XX           | YY       | ZZ        | II          | Signup validation             |
-| Palacios Pineda, Manuel           | HH         | XX           | YY       | ZZ        | II          | Improve UI                    |
-| Palomo García, Miguel             | HH         | XX           | YY       | ZZ        | II          | Build my datasets             |
-| Periáñez Franco, Luis Javier      | HH         | XX           | YY       | ZZ        | II          | Create communities            |
-| **TOTAL**                         | tHH        | tXX          | tYY      | tZZ       | tII         |                               |
+| Diañez Suárez, Daniel             | HH         | 17           | 462       | ZZ        | II          | Remember my password          |
+| Díaz Ordóñez, Pablo               | HH         | 17           | 421       | ZZ        | II          | Bot Integration             |
+| Escalante Ramos, María            | HH         | 24           | 570       | ZZ        | II          | Advanced filtering            |
+| Fernández Rodríguez, Jesús        | HH         | 60           | YY       | ZZ        | II          | Staging area                  | 
+| García Rodríguez, Javier          | HH         | 24           | 1111       | ZZ        | II          | View user profile             |
+| González Ortiz, Miguel            | HH         | 29           | 924       | ZZ        | II          | Rate datasets                 |
+| Mateos Villarejo, Francisco       | HH         | 21           | 1123       | ZZ        | II          | Dashboard                     |
+| Nieto Vicioso, Javier             | HH         | 30           | 1189       | ZZ        | II          | Signup validation             |
+| Palacios Pineda, Manuel           | HH         | 13           | 835       | ZZ        | II          | Improve UI                    |
+| Palomo García, Miguel             | HH         | 24           | 1642       | ZZ        | II          | Build my datasets             |
+| Periáñez Franco, Luis Javier      | HH         | 30           | 1589       | ZZ        | II          | Create communities            |
+| **TOTAL**                         | tHH        | 289          | tYY      | tZZ       | tII         |                               |
 
 
 ### Detalles de los indicadores
@@ -96,11 +96,26 @@ El sistema está basado en una arquitectura cliente-servidor, utilizando **Flask
 ![Arquitectura del Sistema](https://docs.uvlhub.io/assets/images/uvlhub_architecture.svg)
 
 
-1. **Aplicación Web**: El núcleo del sistema, donde los usuarios interactúan con los diferentes subsistemas a través de una interfaz intuitiva. Utiliza Flask para manejar las operaciones del backend y HTML/JavaScript para el frontend.
-2. **Almacenamiento Local**: Se apoya en MariaDB para gestionar los datos de la aplicación y los modelos UVL. Garantiza la persistencia y accesibilidad de los datos.
-3. **API REST Interna**: Actúa como puente entre la aplicación y servicios externos, integrándose con **Zenodo** para almacenamiento y ciencia abierta, y con **Flamapy** para análisis avanzados.
-4. **Integración con Flamapy**: Proporciona soporte para análisis complejos y personalizados relacionados con modelos de características.
-5. **Interfaz de Usuario Web**: Conecta el sistema con el navegador del usuario, ofreciendo una experiencia interactiva y fluida.
+1. **Aplicación Web**:  
+   El núcleo del sistema es una aplicación web accesible desde un navegador. El usuario interactúa con UVLHub a través de una interfaz intuitiva que redirige a un dominio desarrollado en Flask, el cual orquesta cuatro servicios principales:  
+   - **Almacenamiento Local**: Gestiona los modelos UVL y otros datos relevantes.  
+   - **Servicio de Persistencia Zenodo**: Para asegurar la disponibilidad y permanencia de los modelos.  
+   - **Análisis Automatizado de Modelos**: Facilita la validación y el análisis estructural de los modelos.  
+   - **API REST**: Extiende la funcionalidad para permitir la integración con otros dominios y herramientas externas.  
+   El frontend combina HTML y JavaScript, asegurando una experiencia interactiva y fluida para los usuarios.  
+
+2. **Almacenamiento Local**:  
+   Los modelos UVL cargados por los usuarios deben cumplir con la gramática UVL, asegurando una sintaxis válida. Sin embargo, el sistema permite modelos con errores semánticos, como características inactivas o restricciones contradictorias. Los archivos UVL se almacenan localmente, mientras que información adicional, como títulos, descripciones, autores y etiquetas, se registra en una base de datos relacional gestionada con MariaDB.  
+
+3. **Integración con Zenodo**:  
+   Zenodo actúa como un respaldo para el almacenamiento local, ofreciendo persistencia permanente a los datos. Además, proporciona identificadores DOI para los modelos, facilitando su uso en el contexto de la Ciencia Abierta. En caso de pérdida del almacenamiento local, Zenodo permite reconstruir los datos sin problemas.  
+
+4. **Análisis Automatizado de Modelos de Características (AAFM)**:  
+   UVLHub permite a los usuarios analizar automáticamente los modelos cargados, evaluando aspectos como su validez, el número de características, o la cantidad de productos derivados posibles. Este análisis, basado en herramientas avanzadas como Flamapy, asegura que cada modelo sea sintácticamente correcto y reduce la carga del usuario al delegar la verificación en el sistema.  
+
+5. **API REST**:  
+   La API REST interna conecta UVLHub con servicios externos y promueve la Ciencia Abierta al facilitar el acceso a datos y modelos. Esta API está disponible para usuarios registrados con roles de desarrollador, permitiendo la integración de modelos ya validados y analizados en diferentes dominios o aplicaciones.
+
 
 ---
 
@@ -146,11 +161,29 @@ Pringa-hub-2:
 
 #### **Relación entre los Componentes**
 
+- **View user profile**: 
+- **Build my datasets**: 
+- **Rate my datasets**: 
+- **Staging area**:
+- **Create communities**: 
+- **Remember my password**: 
+- **Signup validation**:
+- **Improve UI**: 
+- **Dashboard**: 
+- **Advanced Filtering**: 
+- **Export to draw.io**: 
 
 ---
 
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+
+El desarrollo del proyecto se lleva a cabo mediante una metodología ágil, que promueve la flexibilidad, la colaboración continua y la entrega iterativa de funcionalidades. Este enfoque asegura que se cumplan los objetivos dentro de los plazos establecidos, garantizando a la vez la calidad y el alineamiento con los requisitos de los usuarios. Las iteraciones del proyecto se organizan en hitos (M1, M2, M3), cada uno con objetivos específicos. Las funcionalidades se descomponen en tareas gestionables denominadas **Work Items** (WI), las cuales se asignan a los miembros del equipo para su seguimiento.
+
+Se emplea **GitHub Projects** como herramienta principal para la gestión de tareas, organizando los **Work Items** en columnas como **To Do**, **In Progress**, y **Done**. Esta visualización del flujo de trabajo facilita la priorización de tareas y permite detectar rápidamente bloqueos, promoviendo una comunicación fluida sobre el progreso del proyecto.
+
+El uso de la metodología ágil permite al equipo adaptarse a los cambios en los requisitos, entregando funcionalidades de manera incremental. Esto fomenta la retroalimentación continua de los usuarios y asegura que el proyecto se mantenga alineado con las expectativas de los stakeholders.
+
 
 ---
 
