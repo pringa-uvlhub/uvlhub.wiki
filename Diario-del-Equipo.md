@@ -22,9 +22,9 @@
 
 ## Resumen de total de reuniones empleadas en el equipo
 
-- **Total de reuniones**: 2
+- **Total de reuniones**: 8
 - **Total de reuniones presenciales**: 0 
-- **Total de reuniones virtuales**: 3
+- **Total de reuniones virtuales**: 6
 - **Total de tiempo empleado en reuniones presenciales**: 0
 - **Total de tiempo empleado en reuniones virtuales**: 3 horas y 30 minutos
 
@@ -133,8 +133,15 @@
 
 ### **Temas Tratados**
 1. Etiquetado a las issues relacionadas con los work items.
-2. Creación de una nueva plantilla de issues para los WI.
+2. Desarrollo de un workflow para automatización de releases.
+3. Creación de una nueva issue de tipo `FEAT`.
+4. Decisión de cierre de ramas
 
 ### **Acuerdos Tomados**
 - **Acuerdo 2024-05-01**: Tras acudir a la clase del seguimiento de CI/CD, y consultar con la profesora del aula, Belén Ramos Gutiérrez, acordamos añadir la etiqueta a las issues de los WI. En concreto, se añadirá la de `priority:medium` a todos los WI, a excepción de `Fakenodo`, que recibirá la etiqueta de `priority:critical`.
-- **Acuerdo 2024-05-02**: Se creará una nueva plantilla para declarar issues a work items. No obstante, el objetivo de estas nuevas issues es añadir un cambio asociado a funcionalidad, relacionado directamente con lo solicitado para el M3, con la propuesta de cambio, ya que se asociaría ese cambio a una issue de este tipo.
+- **Acuerdo 2024-05-02**: Antes de esta reunión, se desarrollaban pull requests de `develop` a `main` del tipo `Release/<Fecha>` cada 3 días, sin generar un tag asociado. Tras esto, se decidió que se desarrollaría un nuevo workflow para automatizar la generación de un tag, de forma diaria a las 13:00. Este workflow, además, genera una pull request asociada a esta release, con el formato `Release/<Fecha-diaria>`.
+- **Acuerdo 2024-05-03**: Se creará una nueva issue con formato `FEAT - <Descripción>`, la cual será destinada a incorporar nuevas funcionalidades o aspectos visuales de la aplicación. Esta issue implica también la realización de los tests asociados a las nuevas funcionalidades.
+- **Acuerdo 2024-05-04**: Tras la última clase, se decidió que era más adecuado proceder al cierre de las ramas una vez se diese por finalizada su función.
+
+
+
