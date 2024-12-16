@@ -48,7 +48,7 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 | Diañez Suárez, Daniel             | HH         | 17           | 462       | ZZ        | II          | Remember my password          |
 | Díaz Ordóñez, Pablo               | 60         | 17           | 421       | 6        | 6          | Bot Integration             |
 | Escalante Ramos, María            | HH         | 24           | 570       | ZZ        | II          | Advanced filtering            |
-| Fernández Rodríguez, Jesús        | HH         | 60           | YY       | ZZ        | II          | Staging area                  | 
+| Fernández Rodríguez, Jesús        | 70         | 62           | 3144       | 32        | 21          | Staging area                  | 
 | García Rodríguez, Javier          | HH         | 24           | 1111       | ZZ        | II          | View user profile             |
 | González Ortiz, Miguel            | HH         | 29           | 924       | ZZ        | II          | Rate datasets                 |
 | Mateos Villarejo, Francisco       | HH         | 21           | 1123       | ZZ        | II          | Dashboard                     |
@@ -56,7 +56,7 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 | Palacios Pineda, Manuel           | 60         | 13           | 835       | 5        | 3          | Improve UI                    |
 | Palomo García, Miguel             | 61         | 24           | 1642       | 9        | 14         | Build my datasets             |
 | Periáñez Franco, Luis Javier      | HH         | 30           | 1589       | ZZ        | II          | Create communities            |
-| **TOTAL**                         | tHH        | 289          | tYY      | tZZ       | tII         |                               |
+| [**TOTAL**](https://github.com/pringa-uvlhub/uvlhub/graphs/contributors?from=10%2F21%2F2024)                         | tHH        | 289          | tYY      | tZZ       | tII         |                               |
 
 
 ### Detalles de los indicadores
