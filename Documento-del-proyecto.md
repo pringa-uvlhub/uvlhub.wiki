@@ -46,7 +46,7 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 | Miembro del equipo                | Horas (HH) | Commits (XX) | LoC (YY) | Test (ZZ) | Issues (II) | Work Item                     |
 |-----------------------------------|------------|--------------|----------|-----------|-------------|-------------------------------|
 | Diañez Suárez, Daniel             | HH         | 17           | 462       | ZZ        | II          | Remember my password          |
-| Díaz Ordóñez, Pablo               | HH         | 17           | 421       | ZZ        | II          | Bot Integration             |
+| Díaz Ordóñez, Pablo               | 60         | 17           | 421       | 6        | 6          | Bot Integration             |
 | Escalante Ramos, María            | HH         | 24           | 570       | ZZ        | II          | Advanced filtering            |
 | Fernández Rodríguez, Jesús        | HH         | 60           | YY       | ZZ        | II          | Staging area                  | 
 | García Rodríguez, Javier          | HH         | 24           | 1111       | ZZ        | II          | View user profile             |
