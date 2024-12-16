@@ -53,7 +53,7 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 | González Ortiz, Miguel            | HH         | 29           | 924       | ZZ        | II          | Rate datasets                 |
 | Mateos Villarejo, Francisco       | HH         | 21           | 1123       | ZZ        | II          | Dashboard                     |
 | Nieto Vicioso, Javier             | 60         | 30           | 1189       | 13        | 6          | Signup validation             |
-| Palacios Pineda, Manuel           | HH         | 13           | 835       | ZZ        | II          | Improve UI                    |
+| Palacios Pineda, Manuel           | 60         | 13           | 835       | 5        | 3          | Improve UI                    |
 | Palomo García, Miguel             | HH         | 24           | 1642       | ZZ        | II          | Build my datasets             |
 | Periáñez Franco, Luis Javier      | HH         | 30           | 1589       | ZZ        | II          | Create communities            |
 | **TOTAL**                         | tHH        | 289          | tYY      | tZZ       | tII         |                               |
