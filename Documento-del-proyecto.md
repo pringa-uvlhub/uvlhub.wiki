@@ -55,7 +55,7 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 | Nieto Vicioso, Javier             | 60         | 30           | 1189       | 13        | 6          | Signup validation             |
 | Palacios Pineda, Manuel           | 60         | 13           | 835       | 5        | 3          | Improve UI                    |
 | Palomo García, Miguel             | 61         | 24           | 1642       | 9        | 14         | Build my datasets             |
-| Periáñez Franco, Luis Javier      | HH         | 30           | 1589       | ZZ        | II          | Create communities            |
+| Periáñez Franco, Luis Javier      | 65         | 31           | 1590       | 29        | 11          | Create communities            |
 | [**TOTAL**](https://github.com/pringa-uvlhub/uvlhub/graphs/contributors?from=10%2F21%2F2024)                         | tHH        | 289          | tYY      | tZZ       | tII         |                               |
 
 
