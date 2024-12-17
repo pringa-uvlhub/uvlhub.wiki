@@ -41,22 +41,25 @@
 
 ### Indicadores del proyecto
 
-Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces.
+- Aquí se pueden ver los commits y LoC de cada usuario:[Contribuiciones de todos los usuarios](https://github.com/pringa-uvlhub/uvlhub/graphs/contributors)
+- La responsabilidad de añadir los tests e issues pertenece a cada miembro. Se pueden ver en este [enlace](https://github.com/pringa-uvlhub/uvlhub/issues)
+  - Si queremos ver issues, pasaríamos el filtro de `assignee`.
+- Las horas han sido añadidas mediante una estimación entre todos los miembros.
 
 | Miembro del equipo                | Horas (HH) | Commits (XX) | LoC (YY) | Test (ZZ) | Issues (II) | Work Item                     |
 |-----------------------------------|------------|--------------|----------|-----------|-------------|-------------------------------|
 | Diañez Suárez, Daniel             | 60         | 17           | 462       | 8        | 6          | Remember my password          |
 | Díaz Ordóñez, Pablo               | 60         | 17           | 421       | 6        | 6          | Bot Integration             |
-| Escalante Ramos, María            | 60         | 24           | 570       | 15        | 6          | Advanced filtering            |
+| Escalante Ramos, María            | 60         | 24           | 761       | 15        | 6          | Advanced filtering            |
 | Fernández Rodríguez, Jesús        | 70         | 62           | 3144       | 32        | 21          | Staging area                  | 
-| García Rodríguez, Javier          | 61         | 27           | 1264       | 6        | 11          | View user profile             |
+| García Rodríguez, Javier          | 62         | 27           | 1264       | 6        | 11          | View user profile             |
 | González Ortiz, Miguel            | 64         | 34           | 1498       | 19        | 12          | Rate datasets                 |
-| Mateos Villarejo, Francisco       | 62         | 21           | 1123       | 7        | 7          | Dashboard                     |
-| Nieto Vicioso, Javier             | 60         | 30           | 1189       | 13        | 6          | Signup validation             |
+| Mateos Villarejo, Francisco       | 62         | 22           | 1125       | 7        | 7          | Dashboard                     |
+| Nieto Vicioso, Javier             | 60         | 32          | 1204       | 13        | 6          | Signup validation             |
 | Palacios Pineda, Manuel           | 60         | 13           | 835       | 5        | 3          | Improve UI                    |
 | Palomo García, Miguel             | 61         | 24           | 1642       | 9        | 14         | Build my datasets             |
 | Periáñez Franco, Luis Javier      | 65         | 31           | 1590       | 29        | 11          | Create communities            |
-| [**TOTAL**](https://github.com/pringa-uvlhub/uvlhub/graphs/contributors?from=10%2F21%2F2024)                         | tHH        | 289          | tYY      | tZZ       | tII         |                               |
+| [**TOTAL**](https://github.com/pringa-uvlhub/uvlhub/graphs/contributors?from=10%2F21%2F2024)                         | 683        | 303          | 13946      | 149       | 103         |                               |
 
 
 ### Detalles de los indicadores
