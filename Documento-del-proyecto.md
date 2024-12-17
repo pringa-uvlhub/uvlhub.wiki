@@ -474,10 +474,65 @@ La automatización juega un rol clave en el desarrollo del proyecto. Mediante **
 
 Estos workflows se ejecutan automáticamente al realizar cambios en las ramas principales (**main** y **develop**), proporcionando retroalimentación inmediata al equipo.
 
-
 ---
 
-### Ejercicio de propuesta de cambio
+# Ejercicio de propuesta de cambio
+
+**Funcionalidad**: Mostrar datasets en comunidades
+
+**Objetivo**: Añadir datasets publicados usuarios en las comunidades donde estén inscritos.
+
+## Pasos para Implementar el Cambio
+
+### 1. Creación del Work Item
+
+- Se crea una **issue** con la plantilla asociada en GitHub.
+- Se asignan las etiquetas correspondientes.
+- La **issue** se mueve a la columna **To-Do** en el project.
+
+### 2. Desarrollo
+
+- **Creación de la rama**: Se crea una rama desde GitHub utilizando el formato establecido.
+  - Ejemplo: `feature/datasets-on-communities`.
+  
+- La **issue** se mueve a la columna **In Progress**.
+
+- **Implementación de la lógica**:
+
+  1. **Actualizar el modelo de base de datos**:
+     - Crear una relación entre las entidades **Datasets** y **Comunidades**, asegurando que los datasets puedan estar asociados a varias comunidades.
+     - Crear una tabla intermedia, por ejemplo `user_community_datasets`, que asocie a los usuarios con los datasets dentro de las comunidades en las que están inscritos. Esto puede implicar una relación de muchos a muchos entre usuarios y datasets a través de las comunidades.
+
+  2. **Actualizar los controladores de Flask**:
+     - Añadir una ruta en el controlador que maneje las solicitudes para obtener los datasets asociados a un usuario en las comunidades en las que participa.
+     - Implementar la lógica para consultar los datasets de la base de datos utilizando el ORM de Flask (SQLAlchemy), realizando una consulta que recupere los datasets de cada usuario para las comunidades a las que pertenece.
+     - Filtrar los datasets según la comunidad, mostrando solo aquellos que corresponden a las comunidades donde el usuario está unido.
+
+  3. **Actualizar las vistas**:
+     - Modificar las plantillas HTML en Flask para mostrar los datasets correspondientes en las comunidades en las que el usuario está inscrito.
+     - Incluir una sección en la interfaz de usuario donde se puedan ver todos los datasets disponibles dentro de cada comunidad a la que el usuario pertenece, de forma clara y accesible.
+
+  5. **Integración con otras funcionalidades del sistema**:
+     - Verificar que la nueva funcionalidad no afecte otras áreas del sistema, como la gestión de usuarios, las comunidades o los permisos de acceso a los datasets.
+
+
+
+### 3. Pruebas
+
+- **Pruebas unitarias**: Validan la lógica implementada para las notificaciones.
+- **Pruebas funcionales con Selenium**: Aseguran que los datasets se muestran correctamente en las comunidades, y en la interfaz de usuario, respectivamente.
+- **Pruebas de integración**: Verifican la interacción entre las distintas partes del sistema.
+- **Pruebas de carga con Locust**: Validan el rendimiento del sistema bajo condiciones de carga con muchos datasets y muchos usuarios.
+
+### 4. Revisión y Fusión
+
+- Se abre una **Pull Request** para revisión del código.
+- Un miembro del equipo revisa el código, y una vez aprobado, se fusiona en la rama **develop**.
+
+### 5. Despliegue
+
+- El cambio se despliega a producción tras la release.
+
 
 ---
 
