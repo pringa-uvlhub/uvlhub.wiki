@@ -138,6 +138,8 @@ La gestión se llevará a cabo mediante el tablón de tareas de GitHub, donde ca
 
 Se han definido varios tipos de pull requests para el desarrollo de este proyecto:
 
+El formato seguido es del tipo `type/<Descripción>`, siendo `type` los tipos definidos a continuación:
+
 - **Feature**: Para el desarrollo de la funcionalidad de los working items.
 - **Fix**: Para corrección de bugs aparecidos durante el desarrollo del sistema.
 - **Config**: Destinadas a la configuración del proyecto, como workflows.
