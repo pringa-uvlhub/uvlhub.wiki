@@ -237,13 +237,113 @@ UVLHub representa una solución integral para la gestión y exploración de mode
 ---
 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+# Visión Global del Proceso de Desarrollo
 
-El desarrollo del proyecto se lleva a cabo mediante una metodología ágil, que promueve la flexibilidad, la colaboración continua y la entrega iterativa de funcionalidades. Este enfoque asegura que se cumplan los objetivos dentro de los plazos establecidos, garantizando a la vez la calidad y el alineamiento con los requisitos de los usuarios. Las iteraciones del proyecto se organizan en hitos (M1, M2, M3), cada uno con objetivos específicos. Las funcionalidades se descomponen en tareas gestionables denominadas **Work Items** (WI), las cuales se asignan a los miembros del equipo para su seguimiento.
+## Metodología
 
-Se emplea **GitHub Projects** como herramienta principal para la gestión de tareas, organizando los **Work Items** en columnas como **To Do**, **In Progress**, y **Done**. Esta visualización del flujo de trabajo facilita la priorización de tareas y permite detectar rápidamente bloqueos, promoviendo una comunicación fluida sobre el progreso del proyecto.
+El desarrollo del proyecto se basa en una metodología ágil, la cual garantiza flexibilidad, entrega iterativa y colaboración continua entre los miembros del equipo. Este enfoque facilita la adaptación a cambios de requisitos y asegura que los objetivos se cumplan dentro de los plazos definidos, manteniendo altos estándares de calidad.
 
-El uso de la metodología ágil permite al equipo adaptarse a los cambios en los requisitos, entregando funcionalidades de manera incremental. Esto fomenta la retroalimentación continua de los usuarios y asegura que el proyecto se mantenga alineado con las expectativas de los stakeholders.
+El ciclo de desarrollo está estructurado en hitos (M1, M2, M3), donde cada milestone representa una fase específica con objetivos claros. Las funcionalidades a implementar se desglosan en **Work Items (WI)**, pequeñas tareas manejables que permiten organizar y distribuir el trabajo de manera eficiente.
+
+Para la gestión del flujo de trabajo, se utiliza **GitHub Projects**, organizando los Work Items en columnas como:
+
+- **To Do**: Tareas pendientes.
+- **In Progress**: Trabajo en desarrollo.
+- **Done**: Tareas finalizadas.
+
+## Políticas de Trabajo del Equipo
+
+Para asegurar la calidad del proyecto y la cohesión del equipo, se establecen políticas concretas en torno a ramas, commits, pull requests e issues.
+
+### Política de Ramas
+
+La estrategia adoptada es la siguiente:
+
+- **Ramas principales**:
+
+- `main` o `master`: Rama principal lista para producción.
+- `develop`: Última versión en desarrollo para la próxima release.
+
+- **Ramas auxiliares**:
+
+- `feature`: Para nuevas funcionalidades (creadas a partir de `develop`).
+- `fix`: Para corregir bugs (creadas a partir de `develop`).
+- `configuration`: Para implementar cambios en la configuración del repositorio (creadas a partir de `develop`).
+- `test`: Para implementar las pruebas asociadas a cada WI (creadas a partir de `develop`).
+
+### Política de Commits
+
+- **Buenas prácticas**:
+  - Contenido en **`inglés`**
+  - Mensajes descriptivos, atómicos, cohesivos y coherentes.
+  - Título limitado a 50 caracteres (excluyendo el 'tipo').
+- **Estructura de un commit**:
+
+
+- `type` puede ser:
+  - `Feat`: Nuevas funcionalidades o cambios menores.
+  - `Test`: Pruebas en la aplicación.
+  - `Fix`: Solución de errores.
+  - `Config`: Cambios en la configuracion del proyecto.
+  - `Docs`: Adición o actualización de documentación.
+  - `Migrations`: Para los commits automáticos en develop relacionados con las migraciones.
+- **Cuerpo del mensaje**: Párrafo explicativo siguiendo las reglas descritas.
+
+**Ejemplo**:
+```text
+Test: Testing form and dataset validation works
+```
+
+### Política de issues/incidencias
+
+Antes de comenzar a desarrollar cualquier característica de la aplicación, se debe crear
+una issue correspondiente. Estas podrán ser creadas por cualquier miembro del equipo,
+idealmente al inicio del milestone, pero se podrán añadir posteriormente también. Por
+cada característica/arreglo a implementar se creará una issue asignada al miembro/s del
+equipo que la vaya a desarrollar.
+
+- **Tipos de issues**:
+- `WI - Feature`: Funcionalidad asociada al WI.
+- `WI - Test`: Testeo de las funciones del WI.
+- `FEAT`: Incorporación de nuevas funcionalidades o elementos visuales en la aplicación, y sus tests asociados.
+- `BUG`: Problemas o bugs que afectan el funcionamiento normal de aplicación.
+- `CONFIG`: Para configuraciones del repositorio.
+- `DOCS`: Para temas relacionados con la documentación del proyecto.
+
+La gestión se llevará a cabo mediante el tablón de tareas de GitHub, donde cada issue pasará por 4 estados:
+
+- **Estados de las issues**:
+1. `ToDo`: Tareas identificadas pero no iniciadas.
+2. `In Progress`: Tareas en desarrollo.
+3. `In Review`: Tareas resueltas listas para revisión.
+4. `Done`: Tareas completadas y verificadas.
+
+
+### Flujo de Trabajo
+
+El ciclo de desarrollo para implementar una funcionalidad sigue los siguientes pasos:
+
+1. **Planificación**:
+   - Creación de la issue, con las plantilla correspondiente.
+   - Incorporación de las etiquetas correspondientes a la issue
+   - En el project, pasar la issue a la columna `In Progress`.
+
+2. **Desarrollo**:
+   - Creación de una rama feature** a partir de `develop`.
+   - Implementación de la funcionalidad siguiendo las políticas establecidas., 
+
+3. **Pruebas**:
+   - **Pruebas unitarias**: Validación de módulos individuales.
+   - **Pruebas de integración**: Comprobación del correcto funcionamiento entre componentes.
+   - **Pruebas funcionales con Selenium**: Garantizan la experiencia del usuario.
+
+4. **Revisión y Fusión**:
+   - Creación de una **Pull Request** hacia `develop`.
+   - Revisión por pares y resolución de conflictos.
+   - Aprobación yssssss fusddddión de la rama.
+
+5. **Despliegue**:
+   - Los cambios fusionados en `main` activan automáticamente el proceso de **CI/CD** mediante workflows configurados en **GitHub Actions**, que automatizan el despliegue.
 
 
 ---
