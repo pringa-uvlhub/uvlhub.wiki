@@ -49,7 +49,7 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 | Díaz Ordóñez, Pablo               | 60         | 17           | 421       | 6        | 6          | Bot Integration             |
 | Escalante Ramos, María            | 60         | 24           | 570       | 15        | 6          | Advanced filtering            |
 | Fernández Rodríguez, Jesús        | 70         | 62           | 3144       | 32        | 21          | Staging area                  | 
-| García Rodríguez, Javier          | HH         | 24           | 1111       | ZZ        | II          | View user profile             |
+| García Rodríguez, Javier          | 61         | 27           | 1264       | 6        | 11          | View user profile             |
 | González Ortiz, Miguel            | 64         | 34           | 1498       | 19        | 12          | Rate datasets                 |
 | Mateos Villarejo, Francisco       | HH         | 21           | 1123       | ZZ        | II          | Dashboard                     |
 | Nieto Vicioso, Javier             | 60         | 30           | 1189       | 13        | 6          | Signup validation             |
