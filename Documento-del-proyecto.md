@@ -251,9 +251,13 @@ Para la gestión del flujo de trabajo, se utiliza **GitHub Projects**, organizan
 - **In Progress**: Trabajo en desarrollo.
 - **Done**: Tareas finalizadas.
 
+---
+
 ## Políticas de Trabajo del Equipo
 
 Para asegurar la calidad del proyecto y la cohesión del equipo, se establecen políticas concretas en torno a ramas, commits, pull requests e issues.
+
+---
 
 ### Política de Ramas
 
@@ -270,6 +274,8 @@ La estrategia adoptada es la siguiente:
 - `fix`: Para corregir bugs (creadas a partir de `develop`).
 - `configuration`: Para implementar cambios en la configuración del repositorio (creadas a partir de `develop`).
 - `test`: Para implementar las pruebas asociadas a cada WI (creadas a partir de `develop`).
+
+---
 
 ### Política de Commits
 
@@ -293,6 +299,7 @@ La estrategia adoptada es la siguiente:
 ```text
 Test: Testing form and dataset validation works
 ```
+---
 
 ### Política de issues/incidencias
 
@@ -318,6 +325,38 @@ La gestión se llevará a cabo mediante el tablón de tareas de GitHub, donde ca
 3. `In Review`: Tareas resueltas listas para revisión.
 4. `Done`: Tareas completadas y verificadas.
 
+---
+
+### Política de Pull Requests
+
+Cada cambio en el código se somete a un proceso de revisión por pares antes de integrarse en las ramas principales. El proceso incluye:
+
+1. Solicitar revisión a un miembro del equipo.  
+2. El revisor realiza comentarios o sugiere cambios.  
+3. El autor implementa las modificaciones solicitadas.  
+4. Si el revisor aprueba, la Pull Request se fusiona con la rama correspondiente.  
+
+Se han definido varios tipos de **Pull Requests** siguiendo el formato:  
+**`type/<Descripción>`**, donde **`type`** corresponde a los tipos definidos a continuación:
+
+- **Feature**: Para el desarrollo de la funcionalidad de los working items.  
+- **Fix**: Para la corrección de bugs aparecidos durante el desarrollo del sistema.  
+- **Config**: Destinadas a la configuración del proyecto, como workflows.  
+- **Test**: Para el desarrollo de los tests asociados a cada work item.  
+- **Release**: Destinada a crear la release del proyecto, de la rama `develop` a `main`.  
+
+Este sistema asegura que cada cambio sea revisado desde múltiples perspectivas, lo que reduce errores y mejora la calidad general del proyecto.  
+
+- **Revisión obligatoria** por al menos un miembro del equipo.  
+- **Resolución de conflictos** antes de fusionar.  
+
+---         
+
+### Política de Código
+
+Se garantizará la creación de un código limpio y mantenible, siguiendo el estándar de nomenclatura `snake_case`. Las funciones implementadas serán atómicas, cumpliendo con el principio de responsabilidad única al realizar una única tarea específica. El código incluirá comentarios claros y concisos únicamente donde sea necesario para facilitar su comprensión. Además, los nombres de las variables deberán ser descriptivos, precisos y coherentes con su propósito dentro del sistema.
+
+---
 
 ### Flujo de Trabajo
 
@@ -340,11 +379,45 @@ El ciclo de desarrollo para implementar una funcionalidad sigue los siguientes p
 4. **Revisión y Fusión**:
    - Creación de una **Pull Request** hacia `develop`.
    - Revisión por pares y resolución de conflictos.
-   - Aprobación yssssss fusddddión de la rama.
+   - Aprobación y fusión de la rama.
 
 5. **Despliegue**:
    - Los cambios fusionados en `main` activan automáticamente el proceso de **CI/CD** mediante workflows configurados en **GitHub Actions**, que automatizan el despliegue.
 
+---
+
+### Ejemplo de Implementación
+
+#### Funcionalidad: Datasets en comunidad
+
+##### Creación del Work Item
+- Se crea una **issue** con la plantilla asociada en **GitHub**.  
+- Se asignan las etiquetas correspondientes.  
+- La issue se mueve a la columna **To-Do** en el project.
+
+##### Desarrollo
+
+1. **Creación de la rama**  
+   Las ramas se crean desde GitHub, utilizando el formato establecido.  
+   Ejemplo: `feature/datasets-on-communities`.
+
+2. La issue se mueve a la columna **In progress**.  
+
+3. Implementación de la lógica correspondiente.
+
+##### Pruebas
+- **Pruebas unitarias**: Validan la lógica implementada.  
+- **Pruebas funcionales**: Aseguran que el sistema responde correctamente en la interfaz.
+
+##### Revisión y fusión
+- Se abre una **Pull Request** y otro miembro del equipo revisa el código.  
+- Una vez aprobada, se fusiona en la rama **develop**.
+
+##### Despliegue
+- El cambio se despliega a **producción** tras la release.
+
+
+Este proceso estructurado asegura la calidad y entrega eficiente de cada funcionalidad, manteniendo la integridad del sistema y facilitando la colaboración entre los miembros del equipo.
 
 ---
 
