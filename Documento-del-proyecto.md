@@ -77,7 +77,23 @@ El proyecto está desarrollado por 2 grupos, `pringa-hub-1` y `pringa-hub-2`.
 ---
 
 
-### Resumen ejecutivo (800 palabras aproximadamente)
+### Resumen ejecutivo 
+
+Pringa-hub es una plataforma para la gestión e interacción de datos comunitarios, desarrollada con prácticas modernas y eficientes. Este documento resume los aspectos clave del proyecto, incluyendo metodologías, políticas de equipo, flujos operativos, entorno de desarrollo y pruebas.
+
+Se adoptó una metodología ágil para permitir entregas iterativas, con gestión de tareas a través de GitHub Projects. Esto facilitó el seguimiento y la adaptación al cambio, mejorando constantemente el producto y el proceso de desarrollo.
+
+Se desarrollaron políticas de ramas, commits, issues y pull requests que permitieron un correcto desarrollo durante todo el proyecto, con algunos cambios que mejorase el mismo.
+
+El flujo de trabajo incluyó planificación, desarrollo, pruebas, revisión y despliegue automatizado mediante GitHub Actions. Las pruebas abarcaban unitarias, de integración, funcionales y de carga, utilizando herramientas como pytest, Selenium y Locust.
+
+El entorno de trabajo se basó en Visual Studio Code con extensiones para Python y Docker, y MariaDB para la gestión de bases de datos. Se usaron Docker y Vagrant para asegurar configuraciones consistentes en todos los entornos de desarrollo.
+
+Se ofrecieron tres métodos de instalación: manual, mediante Vagrant, y Docker.
+
+Se implementaron pruebas en varios niveles para asegurar la calidad del proyecto. Las pruebas unitarias validaron módulos, las pruebas funcionales con Selenium validaron la interfaz, y las pruebas de carga con Locust evaluaron el rendimiento.
+
+En resumen, PringaHub ha sido un proyecto de desarrollo ágil y colaborativo, utilizando herramientas modernas para optimizar la gestión de código y la automatización de tareas, lo que prepara al equipo para desafíos tecnológicos futuros.
 
 ---
 # Descripción del Sistema
