@@ -80,98 +80,159 @@ El proyecto está desarrollado por 2 grupos, `pringa-hub-1` y `pringa-hub-2`.
 ### Resumen ejecutivo (800 palabras aproximadamente)
 
 ---
+# Descripción del Sistema
 
-### Descripción del sistema 
+## Visión General
 
-
-#### **Visión General**
-
-El sistema desarrollado tiene como objetivo principal proporcionar un repositorio accesible y eficiente para la gestión, creación y exploración de modelos de características en formato UVL. Está diseñado para soportar diversas funcionalidades, desde la visualización de perfiles hasta la integración con herramientas externas para exportar datos, y se basa en una arquitectura moderna y modular que combina tecnologías web y APIs REST. 
+El sistema desarrollado, denominado **UVLHub**, tiene como objetivo principal proporcionar un repositorio accesible y eficiente para la gestión, creación y exploración de modelos de características en formato **UVL** (User-Variable Language). Este sistema está diseñado para soportar una amplia gama de funcionalidades, desde la visualización de perfiles de usuario hasta la integración con herramientas externas para la exportación de datos.
 
 
-#### **Arquitectura del Sistema**
+Basado en una arquitectura moderna y modular, UVLHub combina tecnologías web avanzadas y APIs REST, garantizando así una alta escalabilidad, flexibilidad y facilidad de mantenimiento. El sistema está orientado a satisfacer las necesidades de diversos tipos de usuarios, incluidos **investigadores**, **desarrolladores** y **analistas de datos**, facilitando la colaboración y el intercambio de conocimientos dentro de la comunidad.
 
-El sistema está basado en una arquitectura cliente-servidor, utilizando **Flask** como el framework principal del backend. Los componentes principales del sistema y sus interacciones se pueden resumir en la siguiente imagen:
+---
+
+## Funcionalidades
+
+Originalmente, el sistema entregado sin las propuestas de work items realizados contaba con esta arquitectura:
+
+
+![Diagrama de Módulos](https://github.com/user-attachments/assets/d113342f-0e7b-4c63-8268-1135f19f562f)
+
+
+UVLHub ofrece un conjunto robusto de funcionalidades que permiten a los usuarios gestionar y explorar modelos de características de manera eficiente. A continuación, se detallan las principales funcionalidades del sistema:
+
+
+### 1. Visualización de Perfiles de Usuario
+- **Perfiles Personalizados:** Cada usuario dispone de un perfil donde se almacena información personal, como nombre, afiliación, ORCID (si aplica) y una lista de sus datasets.
+- **Interacción Social:** Los usuarios pueden explorar los perfiles de otros miembros de la comunidad, facilitando la colaboración y el intercambio de conocimientos.
+
+### 2. Creación y Gestión de Comunidades
+- **Comunidades Temáticas:** Los usuarios pueden crear o unirse a comunidades enfocadas en áreas específicas, como análisis financiero, investigación científica o desarrollo de software.
+
+### 3. Filtrado Avanzado de Datasets
+- **Filtros por Características y Productos:** Búsquedas detalladas utilizando filtros como el número de características (features) y productos derivados (models_uvl).
+- **Filtros Adicionales:** Filtros basados en el tamaño del archivo, tipo de contenido y fecha de creación, optimizando la precisión de los resultados.
+
+### 4. Construcción de Datasets
+- **Generación de Datasets Personalizados:** Los usuarios pueden crear datasets a partir de modelos UVL seleccionados, permitiendo una personalización flexible y eficiente.
+- **Organización y Documentación:** Los datasets generados se organizan automáticamente, facilitando su catalogación y búsqueda dentro de la plataforma.
+
+### 5. Valoración de Datasets
+- **Sistema de Valoración:** Los usuarios pueden valorar y comentar los datasets, permitiendo una retroalimentación colaborativa y la identificación de datasets de alta calidad.
+- **Métricas de Calidad:** Se muestran estadísticas basadas en las valoraciones, facilitando la identificación de datasets más relevantes y fiables.
+
+### 6. Staging Area (Área de Preparación)
+- **Validación de Datos Antes de Subida:** Los datasets se someten a una fase de preparación previa donde se verifica su estructura y contenido antes de ser publicados.
+- **Corrección de Errores:** Los usuarios reciben notificaciones detalladas si se detectan problemas, permitiendo realizar ajustes y mejoras antes de la publicación definitiva.
+
+### 7. Validación por Correo de Registro de Usuarios
+- **Registro Seguro:** Los usuarios deben validar su cuenta a través de un enlace enviado por correo electrónico, asegurando la autenticidad y seguridad de los registros en la plataforma.
+- **Notificaciones de Estado:** Se envían correos de confirmación para completar el proceso de registro y proporcionar detalles adicionales.
+
+### 8. Recuperación de Contraseñas
+- **Proceso Seguro:** Los usuarios pueden restablecer contraseñas mediante un enlace de recuperación enviado por correo electrónico.
+
+### 9. Análisis Automatizado de Modelos de Características (AAFM)
+- **Validación y Análisis Estructural:** UVLHub analiza automáticamente los modelos cargados evaluando su validez, características y productos derivados mediante herramientas como **Flamapy**.
+
+### 10. Integración con APIs REST
+- **Extensión de Funcionalidades:** La API REST permite la integración con servicios externos, facilitando el acceso a datos y modelos para desarrolladores.
+
+### 11. Panel de Control (Dashboard)
+- **Estadísticas y Métricas:** Proporciona una visión general de estadísticas clave.
+
+### 12. Integración de Bots
+- **Automatización y Comunicación:** UVLHub integra un bot conectado a plataformas como **Discord**.
+
+### 13. Mejora de la Interfaz de Usuario
+- **Experiencia Optimizada:** Se implementan mejoras en el diseño y la usabilidad de la plataforma, garantizando una navegación más intuitiva y eficiente para los usuarios.
+- **Componentes Interactivos:** Nuevos elementos visuales y funcionalidades interactivas que facilitan el uso de las herramientas.
+
+---
+
+## Arquitectura del Sistema
+
+UVLHub está construido sobre una arquitectura cliente-servidor robusta y modular. A continuación, se detalla su estructura:
 
 ![Arquitectura del Sistema](https://docs.uvlhub.io/assets/images/uvlhub_architecture.svg)
 
+### 1. Cliente (Frontend)
+- **Tecnologías Utilizadas:** HTML, CSS y JavaScript con frameworks como **Bootstrap**.
+- **Interactividad y Experiencia de Usuario:** Interfaz intuitiva y fácil de navegar.
 
-1. **Aplicación Web**:  
-   El núcleo del sistema es una aplicación web accesible desde un navegador. El usuario interactúa con UVLHub a través de una interfaz intuitiva que redirige a un dominio desarrollado en Flask, el cual orquesta cuatro servicios principales:  
-   - **Almacenamiento Local**: Gestiona los modelos UVL y otros datos relevantes.  
-   - **Servicio de Persistencia Zenodo**: Para asegurar la disponibilidad y permanencia de los modelos.  
-   - **Análisis Automatizado de Modelos**: Facilita la validación y el análisis estructural de los modelos.  
-   - **API REST**: Extiende la funcionalidad para permitir la integración con otros dominios y herramientas externas.  
-   El frontend combina HTML y JavaScript, asegurando una experiencia interactiva y fluida para los usuarios.  
+### 2. Servidor (Backend)
+- **Framework Flask:** Desarrollado con **Flask**, un framework flexible en Python.
+- **Gestión de Datos con SQLAlchemy:** Capa de persistencia con **MariaDB**.
 
-2. **Almacenamiento Local**:  
-   Los modelos UVL cargados por los usuarios deben cumplir con la gramática UVL, asegurando una sintaxis válida. Sin embargo, el sistema permite modelos con errores semánticos, como características inactivas o restricciones contradictorias. Los archivos UVL se almacenan localmente, mientras que información adicional, como títulos, descripciones, autores y etiquetas, se registra en una base de datos relacional gestionada con MariaDB.  
+### 3. Servicios Principales
+- **Almacenamiento Local:** Gestión de almacenamiento y validación de modelos.
+- **Servicio de Persistencia Zenodo:** Sincronización con **Zenodo** para la asignación de DOI.
+- **Análisis Automatizado (AAFM):** Herramientas como **Flamapy** para análisis estructurales.
+- **API REST Interna:** Facilitación de acceso programático.
 
-3. **Integración con Zenodo**:  
-   Zenodo actúa como un respaldo para el almacenamiento local, ofreciendo persistencia permanente a los datos. Además, proporciona identificadores DOI para los modelos, facilitando su uso en el contexto de la Ciencia Abierta. En caso de pérdida del almacenamiento local, Zenodo permite reconstruir los datos sin problemas.  
+### 4. Base de Datos
+- **MariaDB:** Base de datos relacional para almacenar información adicional de los modelos UVL.
 
-4. **Análisis Automatizado de Modelos de Características (AAFM)**:  
-   UVLHub permite a los usuarios analizar automáticamente los modelos cargados, evaluando aspectos como su validez, el número de características, o la cantidad de productos derivados posibles. Este análisis, basado en herramientas avanzadas como Flamapy, asegura que cada modelo sea sintácticamente correcto y reduce la carga del usuario al delegar la verificación en el sistema.  
+### 5. Herramientas de Desarrollo y Despliegue
+- **Docker:** Creación de contenedores consistentes.
+- **GitHub Actions:** Automatización de CI/CD.
+- **Vagrant:** Entornos de desarrollo homogéneos.
 
-5. **API REST**:  
-   La API REST interna conecta UVLHub con servicios externos y promueve la Ciencia Abierta al facilitar el acceso a datos y modelos. Esta API está disponible para usuarios registrados con roles de desarrollador, permitiendo la integración de modelos ya validados y analizados en diferentes dominios o aplicaciones.
-
-
----
-
-#### **Módulos y Componentes**
-
-El sistema está compuesto por diversos módulos que gestionan diferentes aspectos de la funcionalidad. A continuación, se muestra el diagrama de módulos y sus interacciones:
-
-![Diagrama de Módulos](https://github.com/user-attachments/assets/8a27bd70-dd05-42e2-9887-3717974d2a6d)
-
-##### **Descripción Funcional de los Componentes**
-
-1. **Auth (Autenticación)**: Gestiona el inicio de sesión, registro de usuarios y recuperación de contraseñas. Es responsable de garantizar la seguridad y el acceso controlado a las funcionalidades.
-2. **Profile**: Permite a los usuarios visualizar y modificar información personal, configuraciones y preferencias.
-3. **Dataset**: Este es el módulo central, encargado de gestionar la creación, edición y exploración de datasets. Está conectado con otros componentes para soportar funcionalidades avanzadas como el filtrado y la exportación.
-4. **Public y Teams**: Habilitan la gestión de comunidades y fomentan la colaboración entre usuarios.
-5. **Flamapy**: Ofrece herramientas para realizar análisis avanzados de modelos de características, añadiendo valor a los procesos de investigación y desarrollo.
-6. **Webhook**: Facilita la integración de servicios externos y la automatización de flujos de trabajo.
+### 6. Seguridad y Autenticación
+- **Flask-Login y Flask-Mail:** Gestión segura de autenticación y recuperación de contraseñas.
+- **Cifrado y Protección de Datos:** Protección de datos con mecanismos de cifrado.
 
 ---
 
-#### **Cambios Desarrollados**
+## Relación con Subsistemas
 
-Durante el proyecto, se implementaron múltiples mejoras y funcionalidades para enriquecer la experiencia de los usuarios y ampliar las capacidades del sistema. Los principales cambios realizados incluyen:
+UVLHub interactúa con varios subsistemas externos e internos:
 
-Pringa-hub-1
-
-1. **View user profile**
-2. **Build my datasets**
-3. **Rate my datasets**
-4. **Staging area**
-5. **Create communities**
-
-Pringa-hub-2:
-
-6. **Remember my password**
-7. **Signup validation**
-8. **Improve UI**
-9. **Dashboard**
-10. **Advanced Filtering**
-11. **Export to draw.io**
+- **Zenodo:** Almacenamiento externo con asignación de DOI.
+- **Flamapy:** Herramientas avanzadas de análisis de modelos UVL.
+- **Docker:** Gestión de entornos consistentes.
+- **GitHub Actions:** Automatización de integración y despliegue.
+- **Vagrant:** Reproducibilidad de entornos de desarrollo.
+- **Discord (Bot):** Automatización y comunicación en la comunidad.
 
 ---
 
-#### **Relación entre los Componentes**
+## Cambios Desarrollados
 
-- **View user profile**: 
-- **Build my datasets**: 
-- **Rate my datasets**: 
-- **Staging area**:
-- **Create communities**: 
-- **Remember my password**: 
-- **Signup validation**:
-- **Improve UI**: 
-- **Dashboard**: 
-- **Advanced Filtering**: 
-- **Export to draw.io**: 
+### **Pringa-hub-1**
+- **View User Profile:** Visualización de perfiles de usuarios.
+- **Build My Datasets:** Creación de datasets personalizados.
+- **Rate My Datasets:** Valoración y comentarios de datasets.
+- **Staging Area:** Preparación previa a la publicación de datasets.
+- **Create Communities:** Gestión de comunidades temáticas.
+
+### **Pringa-hub-2**
+- **Remember My Password:** Mejora en la recuperación de contraseñas.
+- **Signup Validation:** Validación de registros mediante correo electrónico.
+- **Improve UI:** Optimización de la interfaz similar a GitHub.
+- **Dashboard:** Visualización de estadísticas y métricas.
+- **Advanced Filtering:** Filtros avanzados en las búsquedas.
+- **Bot Integration:** Automatización a través de un bot en Discord.
+
+---
+
+## Revisión Técnica y Adaptación de Requisitos
+
+UVLHub utiliza un conjunto robusto de dependencias y herramientas clave:
+
+- **Flask (3.0.3):** Framework principal.
+- **Flask-RESTful, Flask-SQLAlchemy:** APIs REST y gestión de base de datos.
+- **Flask-Login, Flask-Mail:** Autenticación y recuperación de contraseñas.
+- **Alembic, Flake8, Pytest:** Gestión de migraciones, análisis de código y pruebas.
+- **Flamapy:** Análisis y validación de modelos UVL.
+- **Docker, Vagrant, GitHub Actions:** Consistencia, automatización y despliegue.
+
+---
+
+## Conclusión
+
+UVLHub representa una solución integral para la gestión y exploración de modelos UVL, ofreciendo funcionalidades avanzadas, una arquitectura escalable y prácticas modernas de desarrollo. Con módulos como la gestión de comunidades, análisis automatizado de modelos y la integración con servicios como **Zenodo** y **Discord**, UVLHub facilita la colaboración, el análisis y el intercambio eficiente de datos.
+
 
 ---
 
