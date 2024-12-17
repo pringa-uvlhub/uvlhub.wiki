@@ -13,17 +13,17 @@
 
 | Nombre y Apellidos                | Implicación |
 |-----------------------------------|-------------|
-| Daniel Diañez Suárez              |             |
-| Pablo Díaz Ordóñez                |             |
-| María Escalante Ramos             |             |
-| Jesús Fernández Rodríguez         |             |
-| Javier García Rodríguez           |             |
-| Miguel González Ortiz             |             |
-| Francisco Mateos Villarejo        |             |
-| Javier Nieto Vicioso              |             |
-| Manuel Palacios Pineda            |             |
-| Miguel Palomo García              |             |
-| Luis Javier Periáñez Franco       |             |
+| Daniel Diañez Suárez              |      10     |
+| Pablo Díaz Ordóñez                |      10     |
+| María Escalante Ramos             |      10     |
+| Jesús Fernández Rodríguez         |      10     |
+| Javier García Rodríguez           |      10     |
+| Miguel González Ortiz             |      10     |
+| Francisco Mateos Villarejo        |      10     |
+| Javier Nieto Vicioso              |      10     |
+| Manuel Palacios Pineda            |      10     |
+| Miguel Palomo García              |      10     |
+| Luis Javier Periáñez Franco       |      10     |
 
 
 ---
@@ -390,8 +390,8 @@ El ciclo de desarrollo para implementar una funcionalidad sigue los siguientes p
 
 #### Funcionalidad: Datasets en comunidad
 
-##### Creación del Work Item
-- Se crea una **issue** con la plantilla asociada en **GitHub**.  
+##### Creación de la issue
+- Se crea una **issue** con la plantilla, en este caso de tipo `FEAT`, en **GitHub**.  
 - Se asignan las etiquetas correspondientes.  
 - La issue se mueve a la columna **To-Do** en el project.
 
@@ -478,10 +478,11 @@ Vagrant es una herramienta utilizada para crear entornos virtualizados homogéne
 
 ## 6. Docker
 
+Docker es una plataforma que permite empaquetar aplicaciones y sus dependencias en contenedores, asegurando que se ejecuten de manera consistente en cualquier entorno. El uso de Docker garantiza que el entorno de desarrollo y prueba sea uniforme en todas las máquinas del equipo. Con Docker Compose, los desarrolladores pueden gestionar servicios como bases de datos, servidores web y aplicaciones de forma sencilla, lo que facilita la configuración inicial y evita conflictos entre entornos.
 
 ## 7. Instalación del entorno
 
-Se han desarrollado 2 formas de instalar el proyecto para trabajar en él:
+Se han desarrollado 3 formas de instalar el proyecto para trabajar en él:
 
 ### **Instalación Manual**
 
@@ -495,7 +496,7 @@ Tras haber realizado estos pasos deberá de seguir los pasos de instalación den
 
 ### **Instalación a través de Vagrant**
 
-Para utilizar este método, es necesario tener Vagrant instalado previamente en su sistema. Si aún no lo tiene, consulte la guía proporcionada en el enlace anterior.
+Para utilizar este método, es necesario tener Vagrant instalado previamente en su sistema.
 
 Este enfoque automatiza el proceso de instalación mediante una máquina virtual gestionada a través de Vagrant y provisionada con Ansible. Para realizar la instalación utilizando Vagrant, debe asegurarse de que la tecnología esté instalada en su equipo. A continuación, se detallan los pasos a seguir para su instalación:
 
@@ -563,6 +564,66 @@ vagrant halt
 ```
 vagrant destroy
 ```
+### **Instalación mediante Docker**
+
+Para esta instalación, es necesario tener instalado Docker en su sistema. Si no lo tiene, aquí se especifican todos los pasos.
+
+- Instalar todas las dependencias
+```
+pip install -r requirements.txt
+```
+
+- Copiar las variables de entorno en nuestro sistema
+```
+cp .env.docker.example .env
+```
+
+- Iniciar docker
+```
+sudo systemctl start docker     
+```
+```
+sudo docker compose -f docker/docker-compose.dev.yml up -d
+```
+
+- Parar MariaDB si está en uso
+```
+sudo systemctl stop mariadb 
+```
+```
+sudo docker compose -f docker/docker-compose.dev.yml up -d
+```
+
+- Ver el estado de Docker
+```
+docker ps 
+```
+
+Si entramos en la siguiente URL, debería aparecer el sistema funcionando:
+```
+localhost
+```
+
+
+- Para pararlo
+```
+docker compose -f docker/docker-compose.dev.yml down -v
+```
+```
+sudo systemctl start mariadb
+```
+```
+docker compose -f docker/docker-compose.dev.yml up -d --build
+```
+- Si no se ha parado docker, lanzamos este comando
+```
+sudo systemctl restart docker 
+```
+```
+docker compose -f docker/docker-compose.dev.yml down
+```
+
+
 ## 8. Ejecución de Pruebas
 
 A continuación, se señalas las opciones de comandos disponibles para ejecutar los distintos tipos de pruebas:
@@ -595,9 +656,9 @@ A continuación, se señalas las opciones de comandos disponibles para ejecutar 
 
 ## Pasos para Implementar el Cambio
 
-### 1. Creación del Work Item
+### 1. Creación de la feature
 
-- Se crea una **issue** con la plantilla asociada en GitHub.
+- Se crea una **issue** con la plantilla, en este caso `FEAT`, en GitHub.
 - Se asignan las etiquetas correspondientes.
 - La **issue** se mueve a la columna **To-Do** en el project.
 
@@ -609,38 +670,17 @@ A continuación, se señalas las opciones de comandos disponibles para ejecutar 
 - La **issue** se mueve a la columna **In Progress**.
 
 - **Implementación de la lógica**:
+  
+  - Desarrollar toda la lógica funcional y hacer commits con el formato preestablecido y definido.
+  - Desarrollo de sus tests asociados (pruebas unitarias, de interfaz, y de carga)
+  - En caso de generar archivos de migración, estos no se subirán, debido a un workflow que lo automatiza.
 
-  1. **Actualizar el modelo de base de datos**:
-     - Crear una relación entre las entidades **Datasets** y **Comunidades**, asegurando que los datasets puedan estar asociados a varias comunidades.
-     - Crear una tabla intermedia, por ejemplo `user_community_datasets`, que asocie a los usuarios con los datasets dentro de las comunidades en las que están inscritos. Esto puede implicar una relación de muchos a muchos entre usuarios y datasets a través de las comunidades.
+### 3. Revisión y Fusión
 
-  2. **Actualizar los controladores de Flask**:
-     - Añadir una ruta en el controlador que maneje las solicitudes para obtener los datasets asociados a un usuario en las comunidades en las que participa.
-     - Implementar la lógica para consultar los datasets de la base de datos utilizando el ORM de Flask (SQLAlchemy), realizando una consulta que recupere los datasets de cada usuario para las comunidades a las que pertenece.
-     - Filtrar los datasets según la comunidad, mostrando solo aquellos que corresponden a las comunidades donde el usuario está unido.
+- Se abre una **Pull Request** para revisión del código. En este caso, de tipo `Feature/<Descripción>`.
+- Un miembro del equipo revisa el código, y una vez aprobado, se fusiona en la rama **`develop`**.
 
-  3. **Actualizar las vistas**:
-     - Modificar las plantillas HTML en Flask para mostrar los datasets correspondientes en las comunidades en las que el usuario está inscrito.
-     - Incluir una sección en la interfaz de usuario donde se puedan ver todos los datasets disponibles dentro de cada comunidad a la que el usuario pertenece, de forma clara y accesible.
-
-  5. **Integración con otras funcionalidades del sistema**:
-     - Verificar que la nueva funcionalidad no afecte otras áreas del sistema, como la gestión de usuarios, las comunidades o los permisos de acceso a los datasets.
-
-
-
-### 3. Pruebas
-
-- **Pruebas unitarias**: Validan la lógica implementada para las notificaciones.
-- **Pruebas funcionales con Selenium**: Aseguran que los datasets se muestran correctamente en las comunidades, y en la interfaz de usuario, respectivamente.
-- **Pruebas de integración**: Verifican la interacción entre las distintas partes del sistema.
-- **Pruebas de carga con Locust**: Validan el rendimiento del sistema bajo condiciones de carga con muchos datasets y muchos usuarios.
-
-### 4. Revisión y Fusión
-
-- Se abre una **Pull Request** para revisión del código.
-- Un miembro del equipo revisa el código, y una vez aprobado, se fusiona en la rama **develop**.
-
-### 5. Despliegue
+### 4. Despliegue
 
 - El cambio se despliega a producción tras la release.
 
