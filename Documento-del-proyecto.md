@@ -421,7 +421,59 @@ Este proceso estructurado asegura la calidad y entrega eficiente de cada funcion
 
 ---
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+# Entorno de desarrollo 
+
+
+En el desarrollo del proyecto, el equipo ha empleado diversas herramientas y configuraciones que aseguran un entorno de trabajo robusto, eficiente y reproducible. A continuación, se detallan los entornos de desarrollo utilizados, sus versiones, la configuración adoptada y los pasos necesarios para instalar tanto el sistema como los subsistemas relacionados. Además, se referencia el uso de distintas herramientas por los diversos miembros del grupo.
+
+## 1. Herramientas Principales
+
+### IDE: Visual Studio Code  
+El entorno de desarrollo integrado (IDE) principal utilizado en este proyecto ha sido **Visual Studio Code (VS Code)**. La elección de este IDE se debe a su rendimiento, su extensibilidad mediante plugins y su capacidad para integrarse con herramientas modernas de desarrollo.
+
+- **Versión utilizada**: Última versión estable de Visual Studio Code.
+
+### Extensiones clave utilizadas:
+
+1. **Python**: Proporciona soporte avanzado para desarrollo en Python, con funcionalidades como depuración, linting y formateo automático del código.
+2. **Docker**: Facilita la gestión de contenedores directamente desde el IDE, integrando herramientas esenciales para el desarrollo y las pruebas.
+3. **flake8**: Herramienta de linting para Python que asegura que el código sigue las normas PEP 8 y otras buenas prácticas de estilo.
+
+Además, se configuraron tareas personalizadas dentro de **VS Code** para automatizar la ejecución de pruebas y la compilación del código, facilitando así el flujo de trabajo del equipo.
+
+## 2. Base de Datos
+
+El proyecto hace uso de dos bases de datos, seleccionadas según las etapas del desarrollo:
+
+- **MariaDB**: Utilizada tanto en el entorno de producción como en el entorno de desarrollo.  
+  Se eligió **MariaDB** por su robustez, escalabilidad y soporte para transacciones **ACID**, lo que garantiza integridad y fiabilidad en la gestión de datos.
+
+## 3. Pruebas y Calidad del Código
+
+Para garantizar la calidad del código y el correcto funcionamiento del sistema, el equipo implementó diversas herramientas y marcos de pruebas que abarcan todos los niveles de verificación:
+
+- **Pruebas de Carga con Locust**:  
+  Locust se utiliza para evaluar el rendimiento del sistema bajo condiciones de carga. Estas pruebas permiten identificar cuellos de botella y garantizar que la aplicación pueda manejar un alto volumen de usuarios concurrentes sin degradar su rendimiento.
+
+- **Pruebas Unitarias e Integración con Pytest**:  
+  El framework **pytest** es el principal para ejecutar pruebas unitarias e integración. Cada módulo del sistema tiene diseñadas pruebas unitarias que verifican su funcionalidad individual. Las pruebas de integración aseguran que los módulos interactúen correctamente entre sí.
+
+- **Pruebas Funcionales con Rosemary Selenium**:  
+  Se implementan pruebas automatizadas de la interfaz de usuario (UI) mediante **Rosemary Selenium**, simulando interacciones reales de los usuarios con la aplicación. Estas pruebas validan que los principales flujos de trabajo (como inicio de sesión o manipulación de datos) funcionen correctamente en los navegadores soportados.
+
+## 4. Automatización del Flujo de Trabajo
+
+La automatización juega un rol clave en el desarrollo del proyecto. Mediante **GitHub Actions**, se implementaron flujos de trabajo (workflows) que manejan tareas recurrentes y críticas:
+
+- Ejecución de pruebas unitarias e integración en cada commit.
+- Ejecución de migraciones
+- Release programada con pull request
+- Validación de formato de commits
+- Construcción y despliegue automático del sistema en los entornos de desarrollo y producción.
+- Análisis de calidad del código con herramientas como **Codacy** o **Python Lint**.
+
+Estos workflows se ejecutan automáticamente al realizar cambios en las ramas principales (**main** y **develop**), proporcionando retroalimentación inmediata al equipo.
+
 
 ---
 
