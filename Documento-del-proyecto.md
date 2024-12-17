@@ -55,7 +55,7 @@
 | García Rodríguez, Javier          | 62         | 27           | 1264       | 6        | 11          | View user profile             |
 | González Ortiz, Miguel            | 64         | 34           | 1498       | 19        | 12          | Rate datasets                 |
 | Mateos Villarejo, Francisco       | 62         | 22           | 1125       | 7        | 7          | Dashboard                     |
-| Nieto Vicioso, Javier             | 60         | 32          | 1204       | 13        | 6          | Signup validation             |
+| Nieto Vicioso, Javier             | 63         | 32           | 1204       | 13        | 9          | Signup validation             |
 | Palacios Pineda, Manuel           | 60         | 13           | 835       | 5        | 3          | Improve UI                    |
 | Palomo García, Miguel             | 61         | 24           | 1642       | 9        | 14         | Build my datasets             |
 | Periáñez Franco, Luis Javier      | 65         | 31           | 1590       | 29        | 11          | Create communities            |
