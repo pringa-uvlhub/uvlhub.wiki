@@ -158,7 +158,7 @@ UVLHub ofrece un conjunto robusto de funcionalidades que permiten a los usuarios
 - **Extensión de Funcionalidades:** La API REST permite la integración con servicios externos, facilitando el acceso a datos y modelos para desarrolladores.
 
 ### 11. Panel de Control (Dashboard)
-- **Estadísticas y Métricas:** Proporciona una visión general de estadísticas clave.
+- **Estadísticas y Métricas:** Proporciona una visión general de estadísticas clave. Aplica para el administrador, o para un usuario, siempre y cuando ha publicadao datasets.
 
 ### 12. Integración de Bots
 - **Automatización y Comunicación:** UVLHub integra un bot conectado a plataformas como **Discord**.
