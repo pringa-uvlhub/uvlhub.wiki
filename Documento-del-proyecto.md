@@ -51,7 +51,7 @@ Debe dejar enlaces a evidencias que permitan de una forma sencilla analizar esto
 | Fernández Rodríguez, Jesús        | 70         | 62           | 3144       | 32        | 21          | Staging area                  | 
 | García Rodríguez, Javier          | 61         | 27           | 1264       | 6        | 11          | View user profile             |
 | González Ortiz, Miguel            | 64         | 34           | 1498       | 19        | 12          | Rate datasets                 |
-| Mateos Villarejo, Francisco       | HH         | 21           | 1123       | ZZ        | II          | Dashboard                     |
+| Mateos Villarejo, Francisco       | 62         | 21           | 1123       | 7        | 7          | Dashboard                     |
 | Nieto Vicioso, Javier             | 60         | 30           | 1189       | 13        | 6          | Signup validation             |
 | Palacios Pineda, Manuel           | 60         | 13           | 835       | 5        | 3          | Improve UI                    |
 | Palomo García, Miguel             | 61         | 24           | 1642       | 9        | 14         | Build my datasets             |
