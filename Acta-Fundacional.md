@@ -39,6 +39,7 @@
 6. [Pruebas automáticas](#6-pruebas-automáticas)
 7. [Automatización de la entrega y despliegue](#7-automatización-de-la-entrega-y-despliegue)
 8. [Automatización de la integración](#8-automatización-de-la-integración)
+9. [Política de pull requests] (#9-política-de-pull-requests)
 
 ---
 
@@ -135,6 +136,13 @@ La gestión se llevará a cabo mediante el tablón de tareas de GitHub, donde ca
 
 ---
 
+## 9. Política de pull requests
+
+Se han definido varios tipos de pull requests para el desarrollo de este proyecto:
+
+- ****:
+- ****:
+- ****:
 
 **Pringa-Hub** - Curso 2024/2025
 
