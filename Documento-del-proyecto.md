@@ -471,6 +471,120 @@ La automatización juega un rol clave en el desarrollo del proyecto. Mediante **
 
 Estos workflows se ejecutan automáticamente al realizar cambios en las ramas principales (**main** y **develop**), proporcionando retroalimentación inmediata al equipo.
 
+
+## 5. Vagrant
+
+Vagrant es una herramienta utilizada para crear entornos virtualizados homogéneos. Este enfoque es particularmente útil para configurar entornos de desarrollo en sistemas operativos diferentes, asegurando que todos los desarrolladores trabajen en un entorno idéntico, independientemente de su plataforma local.
+
+## 6. Docker
+
+
+## 7. Instalación del entorno
+
+Se han desarrollado 2 formas de instalar el proyecto para trabajar en él:
+
+### **Instalación Manual**
+
+Para realizar la instalación manual del proyecto primero debemos clonarlo mediante ssh y acceder al repositorio.
+
+```
+git@github.com:pringa-uvlhub/uvlhub.git
+cd uvlhub
+```
+Tras haber realizado estos pasos deberá de seguir los pasos de instalación dentro de la documentación oficial de uvlhub que podrá encontrar [aquí](https://docs.uvlhub.io/installation/manual_installation).
+
+### **Instalación a través de Vagrant**
+
+Para utilizar este método, es necesario tener Vagrant instalado previamente en su sistema. Si aún no lo tiene, consulte la guía proporcionada en el enlace anterior.
+
+Este enfoque automatiza el proceso de instalación mediante una máquina virtual gestionada a través de Vagrant y provisionada con Ansible. Para realizar la instalación utilizando Vagrant, debe asegurarse de que la tecnología esté instalada en su equipo. A continuación, se detallan los pasos a seguir para su instalación:
+
+#### 1. Actualizar la lista de paquetes
+```
+sudo apt update
+```
+```
+sudo apt upgrade
+```
+
+#### 2. Instalar Vagrant, Ansible y VirtualBox
+```
+sudo apt install vagrant ansible virtualbox
+```
+
+##### Si el paquete **vagrant** no está disponible tendrá que ser añadido manualmente el repositorio oficial y la clave GPG:
+
+```
+wget -O - https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg echo "deb [signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list sudo apt update && sudo apt install vagrant ansible virtualbox
+```
+
+Tras instalar Vagrant, deberá clonarse el repositorio mediante ssh, como se indicó en la instalación manual.
+
+
+```
+git@github.com:pringa-uvlhub/uvlhub.git
+cd uvlhub
+```
+Una vez dentro del directorio, deberá copiar el archivo `.env.vagrant.example` al `.env`, y después deberá acceder al subdirectorio de Vagrant.
+```
+cp .env.vagrant.example .env
+cd vagrant
+```
+Tras esto, ya podrá inicial la ejecución del entorno de Vagrant:
+```
+vagrant up
+```
+
+Si todo ha funcionado correctamente, debería ver la versión desplegada de uvlhub en desarrollo en:
+```
+http://localhost:5000
+```
+
+Para acceder a la máquina virtual para ejecutar operaciones, como los tests de `rosemary`, escriba en la terminal:
+```
+vagrant ssh
+```
+
+Si desea salir de la máquina virtual, escriba:
+```
+exit
+```
+Para comprobar el estado, parar o destruir la máquina virtual, puede ejecutar, de forma independiente cada uno de los siguientes:
+
+**Comprobar estado**:
+```
+vagrant status
+```
+**Detener la máquina virtual**:
+```
+vagrant halt
+```
+**Destruir la máquina virtual**:
+```
+vagrant destroy
+```
+## 8. Ejecución de Pruebas
+
+A continuación, se señalas las opciones de comandos disponibles para ejecutar los distintos tipos de pruebas:
+
+- **Pruebas Unitarias**:
+
+`rosemary test <módulo a testear>` 
+
+- **Pruebas de Cobertura**:
+
+`rosemary coverage <módulo a testear>` 
+
+- **Pruebas de Selenium**:
+
+`pytest app/modules/<módulo a testear>/tests/<nombre_test_selenium.py>` 
+
+- **Pruebas de Carga**:
+
+`rosemary locust <módulo a testear>` 
+
+
+
 ---
 
 # Ejercicio de propuesta de cambio
