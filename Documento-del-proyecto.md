@@ -416,9 +416,6 @@ El ciclo de desarrollo para implementar una funcionalidad sigue los siguientes p
 ##### Despliegue
 - El cambio se despliega a **producción** tras la release.
 
-
-Este proceso estructurado asegura la calidad y entrega eficiente de cada funcionalidad, manteniendo la integridad del sistema y facilitando la colaboración entre los miembros del equipo.
-
 ---
 
 # Entorno de desarrollo 
@@ -533,7 +530,19 @@ Estos workflows se ejecutan automáticamente al realizar cambios en las ramas pr
 
 - El cambio se despliega a producción tras la release.
 
-
 ---
 
 ### Conclusiones y trabajo futuro
+
+A lo largo de este proyecto, hemos alcanzado importantes conclusiones tanto a nivel técnico como de trabajo en equipo, lo que ha contribuido significativamente a nuestro crecimiento profesional.
+
+En primer lugar, hemos aprendido que la colaboración efectiva es fundamental para el éxito de cualquier proyecto. Aunque el trabajo individual tiene su valor, las tareas complejas nos han enseñado que la planificación conjunta y la comunicación constante son esenciales para abordar problemas de manera eficiente y con la menor cantidad de imprevistos posibles. Nos enorgullece ver cómo, a través del trabajo en equipo, hemos logrado resolver desafíos y crear soluciones sólidas.
+
+Desde el punto de vista técnico, hemos adquirido una comprensión más profunda sobre herramientas clave como Docker, Render y las soluciones de CI/CD. Si bien estas tecnologías han facilitado enormemente el proceso de despliegue y automatización, también hemos enfrentado obstáculos relacionados con la configuración y el mantenimiento, lo que nos ha permitido aprender de nuestros errores y mejorar nuestra capacidad para gestionar flujos de trabajo y entornos de desarrollo.
+
+Una de las lecciones más valiosas ha sido la importancia de las pruebas automatizadas y la integración continua. Aunque al principio algunos de estos procesos parecían excesivamente complejos, ahora reconocemos su crucial papel en garantizar la fiabilidad y estabilidad del sistema a lo largo de su ciclo de vida.
+
+Sin embargo, no todo ha sido perfecto. Hubo momentos en los que la planificación inicial no se ajustó a la realidad, y nos vimos obligados a realizar ajustes sobre la marcha. Este proceso de adaptación nos ha permitido entender mejor la importancia de la anticipación y la flexibilidad en la gestión de proyectos.
+
+En resumen, aunque hemos logrado avanzar con éxito en muchos aspectos, también nos hemos enfrentado a desafíos que nos han enseñado a ser más cuidadosos con la planificación y más rigurosos con las pruebas. Este proyecto nos ha dejado valiosas lecciones que, sin duda, aplicaremos en futuros desarrollos, fortaleciendo tanto nuestras habilidades técnicas como nuestra capacidad para trabajar en equipo.
+
