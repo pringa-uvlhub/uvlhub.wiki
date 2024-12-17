@@ -37,9 +37,7 @@
 4. [Política de issues/incidencias](#4-política-de-issuesincidencias)
 5. [Gestión del código fuente](#5-gestión-del-código-fuente)
 6. [Pruebas automáticas](#6-pruebas-automáticas)
-7. [Automatización de la entrega y despliegue](#7-automatización-de-la-entrega-y-despliegue)
-8. [Automatización de la integración](#8-automatización-de-la-integración)
-9. [Política de pull requests] (#9-política-de-pull-requests)
+7. [Política de pull requests](#7-política-de-pull-requests)
 
 ---
 
@@ -136,13 +134,16 @@ La gestión se llevará a cabo mediante el tablón de tareas de GitHub, donde ca
 
 ---
 
-## 9. Política de pull requests
+## 7. Política de pull requests
 
 Se han definido varios tipos de pull requests para el desarrollo de este proyecto:
 
-- ****:
-- ****:
-- ****:
+- **Feature**: Para el desarrollo de la funcionalidad de los working items.
+- **Fix**: Para corrección de bugs aparecidos durante el desarrollo del sistema.
+- **Config**: Destinadas a la configuración del proyecto, como workflows.
+- **Test**: Para el desarrollo de los tests asociados a cada work item.
+- **Release**: Destinada a crear la release del proyecto, de develop a main.
+
 
 **Pringa-Hub** - Curso 2024/2025
 
